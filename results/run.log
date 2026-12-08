@@ -1,62 +1,63 @@
-11:29:05 [ 17] p1 вознаграждение (unique so far: 17)
-11:29:14 [  0] p1 оплачу (unique so far: 17)
-11:29:14 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B0+%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%
-11:30:25 [100] p1 оплата задачи (unique so far: 112)
-11:30:34 [ 33] p2 оплата задачи (unique so far: 145)
-11:30:35 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=%D0%BD%D0%B0%D0%B3%D1%80%D0%B0%D0%B4%D0%B0+%D1%80%D1%83%D0%B1+is%3Aissu
-11:31:43 [  0] p1 награда руб (unique so far: 145)
-11:31:54 [100] p1 bounty ₽ (unique so far: 231)
-11:31:54 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=bounty+%E2%82%BD+is%3Aissue+is%3Aopen+no%3Aassignee+created%3A%3E%3D202
-11:33:05 [100] p2 bounty ₽ (unique so far: 320)
-11:33:16 [100] p1 bounty language:python (unique so far: 335)
-11:33:16 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=bounty+language%3Apython+is%3Aissue+is%3Aopen+no%3Aassignee+created%3A%
-11:34:27 [100] p2 bounty language:python (unique so far: 408)
-11:34:37 [100] p1 bounty language:javascript (unique so far: 469)
-11:34:37 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=bounty+language%3Ajavascript+is%3Aissue+is%3Aopen+no%3Aassignee+created
-11:35:48 [100] p2 bounty language:javascript (unique so far: 549)
-11:35:58 [100] p1 bounty language:typescript (unique so far: 581)
-11:35:58 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=bounty+language%3Atypescript+is%3Aissue+is%3Aopen+no%3Aassignee+created
-11:37:08 [100] p2 bounty language:typescript (unique so far: 666)
-11:37:20 [ 85] p1 bounty playwright (unique so far: 711)
-11:37:20 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=bounty+scraper+is%3Aissue+is%3Aopen+no%3Aassignee+created%3A%3E%3D2025-
-11:38:30 [ 23] p1 bounty scraper (unique so far: 716)
-11:38:41 [100] p1 bounty automation (unique so far: 740)
-11:38:42 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=bounty+automation+is%3Aissue+is%3Aopen+no%3Aassignee+created%3A%3E%3D20
-11:39:53 [100] p2 bounty automation (unique so far: 800)
-11:40:03 [ 99] p1 label:"💎 Bounty" (unique so far: 851)
-11:40:04 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=%22%F0%9F%92%8E+Bounty%22+in%3Acomments+is%3Aissue+is%3Aopen+no%3Aassig
-11:41:14 [ 61] p1 "💎 Bounty" in:comments (unique so far: 858)
-11:41:24 [100] p1 label:bounty (unique so far: 886)
-11:41:24 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=label%3Abounty+is%3Aissue+is%3Aopen+no%3Aassignee+created%3A%3E%3D2025-
-11:42:34 [100] p2 label:bounty (unique so far: 942)
-11:42:44 [  2] p1 label:reward (unique so far: 943)
-11:42:44 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=bounty+XMR+is%3Aissue+is%3Aopen+no%3Aassignee+created%3A%3E%3D2025-12-0
-11:43:53 [ 33] p1 bounty XMR (unique so far: 950)
-11:44:03 [ 77] p1 bounty sats (unique so far: 971)
-11:44:03 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=bounty+reward+in%3Atitle+is%3Aissue+is%3Aopen+no%3Aassignee+created%3A%
-11:45:13 [ 10] p1 bounty reward in:title (unique so far: 977)
-11:45:24 [100] p1 bounty USDC (unique so far: 984)
-11:45:24 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=bounty+USDT+is%3Aissue+is%3Aopen+no%3Aassignee+created%3A%3E%3D2025-12-
-11:46:35 [100] p1 bounty USDT (unique so far: 1012)
-11:46:46 [100] p1 "/bounty" in:comments (unique so far: 1013)
-11:46:46 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=%22bounty%3A%22+in%3Atitle+is%3Aissue+is%3Aopen+no%3Aassignee+created%3
-11:47:56 [100] p1 "bounty:" in:title (unique so far: 1017)
-11:48:07 [100] p1 "[bounty" in:title (unique so far: 1017)
-11:48:07 search finished: 1017 unique issues, 1152s elapsed; excluded by filters (with repeats): {'title': 106, 'label': 10, 'repo': 177, 'owner': 281, 'deadline': 14, 'text': 11}
-11:49:06 enriched 50/700
-11:49:54 HTTP 404 body={"message":"Not Found","documentation_url":"https://docs.github.com/rest/issues/timeline#list-timeline-events-for-an-issue","status":"404"} url=https://api.github.com/repos/ldc902/ai-business-ecosystem/issues/204/timeline?per_page=100
-11:49:56 enriched 100/700
-11:50:45 enriched 150/700
-11:51:37 enriched 200/700
-11:52:25 enriched 250/700
-11:53:14 enriched 300/700
-11:54:03 enriched 350/700
-11:54:49 enriched 400/700
-11:55:43 enriched 450/700
-11:56:33 enriched 500/700
-11:57:23 enriched 550/700
-11:58:14 enriched 600/700
-11:59:00 enriched 650/700
-11:59:46 enriched 700/700
-11:59:47 not enriched: {'limit': 317, 'time': 0}
-11:59:47 done: 1017 results, 90 new, enriched 699, 1852s total
+03:38:14 [ 17] p1 вознаграждение (unique so far: 17)
+03:38:23 [  0] p1 оплачу (unique so far: 17)
+03:38:24 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B0+%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%
+03:39:34 [100] p1 оплата задачи (unique so far: 112)
+03:39:43 [ 30] p2 оплата задачи (unique so far: 142)
+03:39:44 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=%D0%BD%D0%B0%D0%B3%D1%80%D0%B0%D0%B4%D0%B0+%D1%80%D1%83%D0%B1+is%3Aissu
+03:40:52 [  0] p1 награда руб (unique so far: 142)
+03:41:03 [100] p1 bounty ₽ (unique so far: 233)
+03:41:03 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=bounty+%E2%82%BD+is%3Aissue+is%3Aopen+no%3Aassignee+created%3A%3E%3D202
+03:42:13 [100] p2 bounty ₽ (unique so far: 325)
+03:42:23 [100] p1 bounty language:python (unique so far: 377)
+03:42:23 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=bounty+language%3Apython+is%3Aissue+is%3Aopen+no%3Aassignee+created%3A%
+03:43:33 [100] p2 bounty language:python (unique so far: 453)
+03:43:44 [100] p1 bounty language:javascript (unique so far: 516)
+03:43:44 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=bounty+language%3Ajavascript+is%3Aissue+is%3Aopen+no%3Aassignee+created
+03:44:55 [100] p2 bounty language:javascript (unique so far: 596)
+03:45:05 [100] p1 bounty language:typescript (unique so far: 671)
+03:45:05 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=bounty+language%3Atypescript+is%3Aissue+is%3Aopen+no%3Aassignee+created
+03:46:16 [100] p2 bounty language:typescript (unique so far: 754)
+03:46:28 [ 84] p1 bounty playwright (unique so far: 793)
+03:46:28 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=bounty+scraper+is%3Aissue+is%3Aopen+no%3Aassignee+created%3A%3E%3D2025-
+03:47:37 [ 24] p1 bounty scraper (unique so far: 798)
+03:47:48 [100] p1 bounty automation (unique so far: 818)
+03:47:48 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=bounty+automation+is%3Aissue+is%3Aopen+no%3Aassignee+created%3A%3E%3D20
+03:48:59 [100] p2 bounty automation (unique so far: 873)
+03:49:09 [100] p1 label:"💎 Bounty" (unique so far: 925)
+03:49:09 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=label%3A%22%F0%9F%92%8E+Bounty%22+is%3Aissue+is%3Aopen+no%3Aassignee+cr
+03:50:18 [  0] p2 label:"💎 Bounty" (unique so far: 925)
+03:50:28 [ 61] p1 "💎 Bounty" in:comments (unique so far: 932)
+03:50:29 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=label%3Abounty+is%3Aissue+is%3Aopen+no%3Aassignee+created%3A%3E%3D2025-
+03:51:38 [100] p1 label:bounty (unique so far: 948)
+03:51:48 [100] p2 label:bounty (unique so far: 1006)
+03:51:48 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=label%3Areward+is%3Aissue+is%3Aopen+no%3Aassignee+created%3A%3E%3D2025-
+03:52:57 [  2] p1 label:reward (unique so far: 1007)
+03:53:07 [ 31] p1 bounty XMR (unique so far: 1011)
+03:53:08 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=bounty+sats+is%3Aissue+is%3Aopen+no%3Aassignee+created%3A%3E%3D2025-12-
+03:54:17 [ 68] p1 bounty sats (unique so far: 1028)
+03:54:26 [  9] p1 bounty reward in:title (unique so far: 1034)
+03:54:26 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=bounty+USDC+is%3Aissue+is%3Aopen+no%3Aassignee+created%3A%3E%3D2025-12-
+03:55:37 [100] p1 bounty USDC (unique so far: 1038)
+03:55:48 [100] p1 bounty USDT (unique so far: 1068)
+03:55:48 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=%22%2Fbounty%22+in%3Acomments+is%3Aissue+is%3Aopen+no%3Aassignee+create
+03:56:59 [100] p1 "/bounty" in:comments (unique so far: 1070)
+03:57:10 [100] p1 "bounty:" in:title (unique so far: 1081)
+03:57:10 HTTP 403 try 1/3 remaining=27 wait=60.0s body={ "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits", "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your r url=https://api.github.com/search/issues?q=%22%5Bbounty%22+in%3Atitle+is%3Aissue+is%3Aopen+no%3Aassignee+created%3
+03:58:20 [100] p1 "[bounty" in:title (unique so far: 1081)
+03:58:20 search finished: 1081 unique issues, 1217s elapsed; excluded by filters (with repeats): {'owner': 265, 'repo': 170, 'title': 83, 'deadline': 8, 'text': 14, 'label': 21}
+03:59:14 enriched 50/700
+04:00:05 enriched 100/700
+04:00:55 enriched 150/700
+04:01:48 enriched 200/700
+04:02:40 enriched 250/700
+04:03:29 enriched 300/700
+04:04:13 enriched 350/700
+04:05:05 enriched 400/700
+04:05:57 enriched 450/700
+04:06:48 enriched 500/700
+04:07:36 enriched 550/700
+04:08:22 enriched 600/700
+04:09:07 enriched 650/700
+04:09:43 enriched 700/700
+04:09:43 not enriched: {'limit': 381, 'time': 0}
+04:09:43 done: 1081 results, 164 new, enriched 700, 1900s total
