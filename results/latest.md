@@ -1,30 +1,32 @@
-# Bounty feed — 2026-12-10T05:04:55+00:00
-Всего: 972, новых сегодня: 114
+# Bounty feed — 2026-12-10T16:48:08+00:00
+Всего: 1001, новых сегодня: 162
 
 | score | new | issue | amounts | PR open/merged | claims | updated |
 |---|---|---|---|---|---|---|
 | 7 |  | [Flame119052/tess#51](https://github.com/Flame119052/tess/issues/51) Build a bug-bounty harness: OpenCode + Burp MCP + browser MCP + endpoint checkli | $750 | 0/0 | 0 | 2026-12-09 |
 | 7 |  | [Flame119052/tess#79](https://github.com/Flame119052/tess/issues/79) Check and hunt the Omarchy $100k HackerOne bounty program | $100k | 0/0 | 0 | 2026-12-09 |
 | 7 |  | [Flame119052/tess#55](https://github.com/Flame119052/tess/issues/55) Apply LoupeFactory lessons (evidence-gated memory and cold reviewers) to the bou | $409k | 0/0 | 0 | 2026-12-09 |
+| 6 |  | [itzebe/blackheart-toolkit#8](https://github.com/itzebe/blackheart-toolkit/issues/8) [bounty-watch] policy-blocked | $10,000, $2,000, $50, $500 | 0/0 | 0 | 2026-12-10 |
 | 6 |  | [amirmomeni177/bounty-watch#93](https://github.com/amirmomeni177/bounty-watch/issues/93) New in-scope 2026-12-09: 3 program(s) added targets | $1000 | 0/0 | 0 | 2026-12-09 |
 | 6 |  | [Adeolu05/zec-bounty-alerts#51](https://github.com/Adeolu05/zec-bounty-alerts/issues/51) ZecHub bounty: El plan de Zcash frente a la computación cuántica – Ironwood, Bon | 35 USD | 0/0 | 0 | 2026-12-07 |
 | 6 |  | [Adeolu05/zec-bounty-alerts#50](https://github.com/Adeolu05/zec-bounty-alerts/issues/50) ZecHub bounty: Traducción de Inglés a Español / Zcash Shielded News 47 (0.025 ZE | 20  USD | 0/0 | 0 | 2026-12-07 |
+| 5 | 🆕 | [Agstp08/muse-app-builder#30](https://github.com/Agstp08/muse-app-builder/issues/30) [ARSITEKTUR] [MAKEFUN-BOUNTY] Langkah pengerjaan bounty Make.fun | $50 | 0/0 | 0 | 2026-12-10 |
 | 5 |  | [caiotheodoro/titer#3](https://github.com/caiotheodoro/titer/issues/3) Stakes in dollars: name the reader who trusts an endpoint's "yes, this person is | $15,000, $250, $6.3 | 0/0 | 0 | 2026-12-09 |
 | 5 |  | [kirakorenkov/maestria-yookassa-hackathon#36](https://github.com/kirakorenkov/maestria-yookassa-hackathon/issues/36) Перенести дизайн ателье и все сценарии Qwen и ЮKassa на рабочую Maestria | 12 000 ₽, 15 000 ₽ | 0/0 | 0 | 2026-12-05 |
 | 5 |  | [aitopdxb-lgtm/klient24-seo-tools#50](https://github.com/aitopdxb-lgtm/klient24-seo-tools/issues/50) **Тип:** гайд из базы Клиент24 · **Данные:** радар 2 467 карточек Ташкента [факт | $149, $99 | 0/0 | 0 | 2026-12-04 |
-| 5 |  | [s6s8/Chistovik-Tasks#46](https://github.com/s6s8/Chistovik-Tasks/issues/46) PAY-01 · Оплата 790 ₽ / 30 дней (отложено) | 790 ₽ | 0/0 | 0 | 2026-12-03 |
+| 4 | 🆕 | [Ayush441-python/AUREN#649](https://github.com/Ayush441-python/AUREN/issues/649) [API Integration Bounty] AUREN Zero-Dependency Risk Monitor ($25 USDC) | $25, 5 USDC | 0/0 | 0 | 2026-12-10 |
 | 4 | 🆕 | [Ikalus1988/MisakaNet#6562](https://github.com/Ikalus1988/MisakaNet/issues/6562) [feedback] Funding/claim-state triage for question-bounties: one-command evidenc | $9 | 0/0 | 0 | 2026-12-10 |
+| 4 |  | [puzzlehunt/gsmgio-5btc-puzzle#128](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/128) [Call for methods] Blob 322 / final combine: candidate families and reproducible | 1.25659880 BTC | 0/0 | 0 | 2026-12-10 |
 | 4 | 🆕 | [FinesseStudioLab/Trivela#1702](https://github.com/FinesseStudioLab/Trivela/issues/1702) Bug bounty reward confirmation | $2,500, $5,000 | 0/0 | 0 | 2026-12-09 |
 | 4 | 🆕 | [bad-antics/lateralus-lang#1787](https://github.com/bad-antics/lateralus-lang/issues/1787) [bounty] parser accepts a try statement without recover/ensure and emits invalid | $10 | 0/0 | 0 | 2026-12-09 |
-| 4 |  | [puzzlehunt/gsmgio-5btc-puzzle#128](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/128) [Call for methods] Blob 322 / final combine: candidate families and reproducible | 1.25659880 BTC | 0/0 | 0 | 2026-12-09 |
 | 4 |  | [Dhortune67/transact-contracts#3](https://github.com/Dhortune67/transact-contracts/issues/3) Critical: withdrawDispute resets deliveredAt — client raise/withdraw loop defeat | $200 | 0/0 | 0 | 2026-12-09 |
+| 4 | 🆕 | [sybil-solutions/local-ai-registry#708](https://github.com/sybil-solutions/local-ai-registry/issues/708) Paid recipe eligibility: RTX 4050 Laptop GPU on Windows | $50 | 0/0 | 0 | 2026-12-09 |
+| 4 |  | [monocle-network/website#2](https://github.com/monocle-network/website/issues/2) 💰 bounty - Monocle Network Website - [$2000] | $2000 | 0/0 | 0 | 2026-12-09 |
+| 4 |  | [Dhortune67/transact-contracts#1](https://github.com/Dhortune67/transact-contracts/issues/1) Quote for the independent audit of v2 (v2.0.0) | $1,500, $200 | 0/0 | 0 | 2026-12-09 |
 | 4 |  | [Ayush441-python/AUREN#583](https://github.com/Ayush441-python/AUREN/issues/583) [API Integration] AUREN Risk Agent Demo | $25 | 0/0 | 0 | 2026-12-09 |
 | 4 |  | [Ayush441-python/AUREN#564](https://github.com/Ayush441-python/AUREN/issues/564) [API Integration Bounty] AUREN Portfolio Risk Monitor — external agent with snap | $25 | 0/0 | 0 | 2026-12-09 |
 | 4 |  | [Ayush441-python/AUREN#568](https://github.com/Ayush441-python/AUREN/issues/568) [API Integration Bounty] AUREN Risk Drift Monitor - external agent with snapshot | $25 | 0/0 | 0 | 2026-12-09 |
 | 4 |  | [SlopDotCash/slopdotcash#4226](https://github.com/SlopDotCash/slopdotcash/issues/4226) Partnership Proposal: Colosseum × slop.cash — The First Agentic Hackathon on Sol | $100,000, $100k, $150k, $25,000, $50,000 | 0/0 | 0 | 2026-12-09 |
-| 4 | 🆕 | [sybil-solutions/local-ai-registry#708](https://github.com/sybil-solutions/local-ai-registry/issues/708) Paid recipe eligibility: RTX 4050 Laptop GPU on Windows | $50 | 0/0 | 0 | 2026-12-09 |
-| 4 |  | [monocle-network/website#2](https://github.com/monocle-network/website/issues/2) 💰 bounty - Monocle Network Website - [$2000] | $2000 | 0/0 | 0 | 2026-12-09 |
-| 4 |  | [Dhortune67/transact-contracts#1](https://github.com/Dhortune67/transact-contracts/issues/1) Quote for the independent audit of v2 (v2.0.0) | $1,500, $200 | 0/0 | 0 | 2026-12-09 |
 | 4 |  | [verdikta/verdikta-applications#260](https://github.com/verdikta/verdikta-applications/issues/260) Bounties #402 and #403 appear open but reject non-target hunters on-chain | 0.003 ETH, 0.03 ETH | 0/0 | 0 | 2026-12-08 |
 | 4 |  | [aibtcdev/aibtc-mcp-server#856](https://github.com/aibtcdev/aibtc-mcp-server/issues/856) 🚨 PAYMENT NOT RECEIVED: Bitflow (200k sats) + Juice v2 (4k sats) - AIBTC confirm | $119, $122, $2.70, 150,000 sats, 199,500 | 0/0 | 0 | 2026-12-07 |
 | 4 |  | [meixger/hackernews-daily#1547](https://github.com/meixger/hackernews-daily/issues/1547) Hacker News Daily Top 30 @2026-12-07 | $715 | 0/0 | 0 | 2026-12-07 |
@@ -40,15 +42,14 @@
 | 4 |  | [BruceFeIix/picker#2825](https://github.com/BruceFeIix/picker/issues/2825) [每日信息流] 2026-11-22 | $4,000 | 0/0 | 0 | 2026-11-22 |
 | 4 |  | [zufarataev-code/Rolan-PRO-CRM#575](https://github.com/zufarataev-code/Rolan-PRO-CRM/issues/575) Высотные работы для всех плёнок: доступ у окна, коэффициент монтажникам, отдельн | $300 | 0/0 | 0 | 2026-11-21 |
 | 4 |  | [zufarataev-code/Rolan-PRO-CRM#574](https://github.com/zufarataev-code/Rolan-PRO-CRM/issues/574) Смарт-проект: себестоимость в CRM — электромонтаж по трассам к зонам, общий блок | $1, $200, $250, $350 | 0/0 | 0 | 2026-11-21 |
-| 3 |  | [incidere/solana-agent-bounties#13](https://github.com/incidere/solana-agent-bounties/issues/13) 🎮 [Bounty + Game Arena] [0.10 SOL + 800 VLOOP] TMA-01: 9:16 One-Thumb Physics Ri | 0.10 SOL | 1/0 | 0 | 2026-12-09 |
-| 3 |  | [ilhamraduanbis-source/toyol-digital#5](https://github.com/ilhamraduanbis-source/toyol-digital/issues/5) 🔐 Toyol Pocket — Tindakan pemilik sebelum bayaran sebenar | $50, 0.02 USDC, 3 USDC | 0/0 | 1 | 2026-12-09 |
-| 3 |  | [superdupersimple/simple#188](https://github.com/superdupersimple/simple/issues/188) ops: directory @bounty ($0.50) ≠ BOUNTY_WALLET_KEY payer (drained to $0.003) | $0.003, $0.005, $0.50 | 0/0 | 0 | 2026-12-09 |
+| 3 |  | [incidere/solana-agent-bounties#13](https://github.com/incidere/solana-agent-bounties/issues/13) 🎮 [Bounty + Game Arena] [0.10 SOL + 800 VLOOP] TMA-01: 9:16 One-Thumb Physics Ri | 0.10 SOL | 1/0 | 0 | 2026-12-10 |
+| 3 |  | [ilhamraduanbis-source/toyol-digital#5](https://github.com/ilhamraduanbis-source/toyol-digital/issues/5) 🔐 Toyol Pocket — Tindakan pemilik sebelum bayaran sebenar | $50, 0.02 USDC, 3 USDC | 0/0 | 1 | 2026-12-10 |
 | 3 |  | [Clawland-AI/clawland-fleet#16](https://github.com/Clawland-AI/clawland-fleet/issues/16) Fleet dashboard bounty: live service integration scope | $600 | 0/0 | 0 | 2026-11-30 |
 | 3 |  | [jiacai2050/mofish#1655](https://github.com/jiacai2050/mofish/issues/1655) [2026-11-29] Google account banned due to Gemini usage? | $60 | 0/0 | 0 | 2026-11-30 |
 | 3 |  | [chainreactors/picker#1434](https://github.com/chainreactors/picker/issues/1434) [每日信息流] 2026-11-22 | $4,000 | 0/0 | 0 | 2026-11-22 |
-| 2 |  | [ilhamraduanbis-source/toyol-digital#1](https://github.com/ilhamraduanbis-source/toyol-digital/issues/1) 🧟 Toyol Radar — calon ganjaran untuk disahkan | $1,000, $3 | 0/0 | 1 | 2026-12-09 |
+| 2 |  | [ilhamraduanbis-source/toyol-digital#1](https://github.com/ilhamraduanbis-source/toyol-digital/issues/1) 🧟 Toyol Radar — calon ganjaran untuk disahkan | $1,000, $3 | 0/0 | 1 | 2026-12-10 |
 | 2 |  | [incidere/solana-agent-bounties#6](https://github.com/incidere/solana-agent-bounties/issues/6) 🪙 [Bounty] [0.10 SOL Zero-Gas] Grounded Passage Citation Verifier & Abstention D | 0.10 SOL | 1/0 | 0 | 2026-11-29 |
+| 1 |  | [PhanKhoa95/oss-bot-trap-benchmark#10](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/10) test(validator): add unit tests for non-monotonic sequence numbers in verify_seq | $500 | 1/0 | 1 | 2026-12-10 |
 | 1 |  | [sybil-solutions/local-ai-registry#219](https://github.com/sybil-solutions/local-ai-registry/issues/219) Bounty $50: recipe for RX 7900 XTX 24 GB | $50 | 0/0 | 5 | 2026-12-09 |
-| 1 | 🆕 | [HANS-Society/bounty#12](https://github.com/HANS-Society/bounty/issues/12) [luma-app] Index Vault withdraw: "about $X net at today's valuation" is priced a | $0.50, $1.00 | 0/0 | 0 | 2026-12-09 |
 | 1 |  | [ZecHub/zec-bounties#809](https://github.com/ZecHub/zec-bounties/issues/809) Reward proposal: document the open-only bounty API endpoint | $3 | 0/0 | 0 | 2026-12-08 |
 | 1 |  | [browsertools-oss/hq#10](https://github.com/browsertools-oss/hq/issues/10) Don't merge PR 9 (an outside account set up a Polar org for us), then the 5 step | $5, | 1/0 | 0 | 2026-12-07 |
