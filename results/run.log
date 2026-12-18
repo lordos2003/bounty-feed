@@ -1,48 +1,70 @@
-08:09:39 [ 20] p1 вознаграждение (unique so far: 20)
-08:09:48 [  0] p1 оплачу (unique so far: 20)
-08:09:58 [100] p1 оплата задачи (unique so far: 115)
-08:10:07 [ 51] p2 оплата задачи (unique so far: 163)
-08:10:15 [  1] p1 награда руб (unique so far: 164)
-08:10:26 [100] p1 bounty ₽ (unique so far: 258)
-08:10:36 [100] p2 bounty ₽ (unique so far: 340)
-08:10:46 [100] p1 bounty language:python (unique so far: 371)
-08:10:56 [100] p2 bounty language:python (unique so far: 447)
-08:11:05 [100] p1 bounty language:javascript (unique so far: 511)
-08:11:15 [100] p2 bounty language:javascript (unique so far: 584)
-08:11:25 [100] p1 bounty language:typescript (unique so far: 653)
-08:11:35 [100] p2 bounty language:typescript (unique so far: 744)
-08:11:45 [100] p1 bounty playwright (unique so far: 796)
-08:11:54 [ 22] p2 bounty playwright (unique so far: 816)
-08:12:03 [ 34] p1 bounty scraper (unique so far: 826)
-08:12:13 [100] p1 bounty automation (unique so far: 853)
-08:12:23 [ 99] p2 bounty automation (unique so far: 912)
-08:12:32 [ 47] p1 label:"💎 Bounty" (unique so far: 916)
-08:12:41 [ 54] p1 "💎 Bounty" in:comments (unique so far: 916)
-08:12:51 [100] p1 label:bounty (unique so far: 941)
-08:13:00 [ 97] p2 label:bounty (unique so far: 992)
-08:13:08 [  5] p1 label:reward (unique so far: 995)
-08:13:17 [ 21] p1 bounty XMR (unique so far: 997)
-08:13:26 [ 58] p1 bounty sats (unique so far: 1016)
-08:13:35 [ 11] p1 bounty reward in:title (unique so far: 1022)
-08:13:45 [100] p1 bounty USDC (unique so far: 1037)
-08:13:55 [100] p1 bounty USDT (unique so far: 1059)
-08:14:05 [100] p1 "/bounty" in:comments (unique so far: 1061)
-08:14:15 [100] p1 "bounty:" in:title (unique so far: 1073)
-08:14:25 [100] p1 "[bounty" in:title (unique so far: 1073)
-08:14:25 search finished: 1073 unique issues, 294s elapsed; excluded by filters (with repeats): {'deadline': 2, 'title': 123, 'repo': 97, 'owner': 339, 'label': 33, 'text': 5}
-08:15:23 enriched 50/700
-08:16:11 enriched 100/700
-08:17:01 enriched 150/700
-08:17:53 enriched 200/700
-08:18:39 enriched 250/700
-08:19:24 enriched 300/700
-08:20:13 enriched 350/700
-08:21:07 enriched 400/700
-08:21:58 enriched 450/700
-08:22:47 enriched 500/700
-08:23:37 enriched 550/700
-08:24:25 enriched 600/700
-08:25:23 enriched 650/700
-08:26:18 enriched 700/700
-08:26:19 not enriched: {'limit': 373, 'time': 0}
-08:26:19 done: 1073 results, 138 new, enriched 700, 1008s total
+19:00:11 [ 20] p1 вознаграждение (unique so far: 20)
+19:00:19 [  0] p1 оплачу (unique so far: 20)
+19:00:30 [100] p1 оплата задачи (unique so far: 115)
+19:00:40 [ 54] p2 оплата задачи (unique so far: 166)
+19:00:48 [  1] p1 награда руб (unique so far: 167)
+19:00:58 [100] p1 bounty ₽ (unique so far: 251)
+19:01:09 [100] p2 bounty ₽ (unique so far: 326)
+19:01:19 [100] p1 bounty language:python (unique so far: 353)
+19:01:30 [100] p2 bounty language:python (unique so far: 434)
+19:01:40 [100] p1 bounty language:javascript (unique so far: 494)
+19:01:50 [100] p2 bounty language:javascript (unique so far: 569)
+19:02:01 [100] p1 bounty language:typescript (unique so far: 629)
+19:02:11 [100] p2 bounty language:typescript (unique so far: 726)
+19:02:22 [100] p1 bounty playwright (unique so far: 781)
+19:02:31 [ 24] p2 bounty playwright (unique so far: 803)
+19:02:40 [ 35] p1 bounty scraper (unique so far: 813)
+19:02:50 [100] p1 bounty automation (unique so far: 836)
+19:03:01 [ 99] p2 bounty automation (unique so far: 894)
+19:03:10 [ 47] p1 label:"💎 Bounty" (unique so far: 898)
+19:03:20 [ 54] p1 "💎 Bounty" in:comments (unique so far: 898)
+19:03:30 [ 97] p1 label:bounty (unique so far: 909)
+19:03:38 [  5] p1 label:reward (unique so far: 912)
+19:03:47 [ 21] p1 bounty XMR (unique so far: 914)
+19:03:56 [ 56] p1 bounty sats (unique so far: 934)
+19:04:05 [ 10] p1 bounty reward in:title (unique so far: 941)
+19:04:15 [100] p1 bounty USDC (unique so far: 956)
+19:04:26 [ 96] p1 bounty USDT (unique so far: 978)
+19:04:36 [100] p1 "/bounty" in:comments (unique so far: 978)
+19:04:46 [100] p1 "bounty:" in:title (unique so far: 989)
+19:04:55 [100] p1 "[bounty" in:title (unique so far: 989)
+19:04:55 search finished: 989 unique issues, 294s elapsed; excluded by filters (with repeats): {'deadline': 4, 'owner': 324, 'label': 49, 'title': 109, 'repo': 86, 'text': 5}
+19:05:00 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/siccfo/sic-escrow/issues/24/timeline?per_page=100
+19:05:02 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/siccfo/sic-escrow/issues/25/timeline?per_page=100
+19:05:05 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/mergeos-bounties/mergeos/issues/64/timeline?per_page=100
+19:05:07 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/aLexzzz430/Cognitive-OS/issues/5/timeline?per_page=100
+19:05:10 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/iii123iii/Crystal-PDF/issues/3/timeline?per_page=100
+19:05:13 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/Directcode2/floky-board/issues/114/timeline?per_page=100
+19:05:15 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/JohnDominicJasmin/liquidity-hq/issues/1630/timeline?per_page=100
+19:06:16 enriched 50/700
+19:06:32 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/bad-antics/lateralus-lang/issues/2273/timeline?per_page=100
+19:06:34 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/bad-antics/lateralus-lang/issues/2237/timeline?per_page=100
+19:06:37 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/bad-antics/lateralus-lang/issues/2311/timeline?per_page=100
+19:07:30 enriched 100/700
+19:08:11 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/ordinalOS/gitclaw/issues/27/timeline?per_page=100
+19:08:14 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/bad-antics/lateralus-lang/issues/2363/timeline?per_page=100
+19:08:16 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/bad-antics/lateralus-lang/issues/2362/timeline?per_page=100
+19:08:19 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/bad-antics/lateralus-lang/issues/2361/timeline?per_page=100
+19:08:22 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/bad-antics/lateralus-lang/issues/2360/timeline?per_page=100
+19:08:24 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/bad-antics/lateralus-lang/issues/2359/timeline?per_page=100
+19:08:27 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/bad-antics/lateralus-lang/issues/2357/timeline?per_page=100
+19:08:29 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/Taku-OS/taku-os/issues/189/timeline?per_page=100
+19:08:35 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/Core-Foundry/Notify-Chain/issues/1233/timeline?per_page=100
+19:08:38 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/bad-antics/lateralus-lang/issues/2313/timeline?per_page=100
+19:08:40 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/bad-antics/lateralus-lang/issues/2288/timeline?per_page=100
+19:08:43 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/bad-antics/lateralus-lang/issues/2297/timeline?per_page=100
+19:08:45 HTTP 503 body={"message": "No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the pr url=https://api.github.com/repos/bad-antics/lateralus-lang/issues/2300/timeline?per_page=100
+19:08:51 enriched 150/700
+19:09:45 enriched 200/700
+19:10:26 enriched 250/700
+19:11:18 enriched 300/700
+19:12:13 enriched 350/700
+19:13:03 enriched 400/700
+19:13:54 enriched 450/700
+19:14:45 enriched 500/700
+19:15:36 enriched 550/700
+19:16:30 enriched 600/700
+19:17:22 enriched 650/700
+19:18:11 enriched 700/700
+19:18:12 not enriched: {'limit': 289, 'time': 0}
+19:18:12 done: 989 results, 193 new, enriched 677, 1091s total
