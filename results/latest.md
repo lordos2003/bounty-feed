@@ -1,50 +1,60 @@
-# Bounty feed — 2026-12-20T18:35:04+00:00
-Всего: 975, новых сегодня: 197
+# Bounty feed — 2026-12-21T08:48:57+00:00
+Всего: 973, новых сегодня: 137
 
 | score | new | issue | amounts | PR open/merged | claims | updated |
 |---|---|---|---|---|---|---|
 | 7 |  | [digitopia376-sketch/bounty-board#21](https://github.com/digitopia376-sketch/bounty-board/issues/21) [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4438 — [Bounty] [BOUNTY $925]  | $925 | 0/0 | 0 | 2026-12-19 |
-| 7 |  | [Flame119052/tess#51](https://github.com/Flame119052/tess/issues/51) Build a bug-bounty harness: OpenCode + Burp MCP + browser MCP + endpoint checkli | $750 | 0/0 | 0 | 2026-12-17 |
 | 6 |  | [nick-transition/fitapp#226](https://github.com/nick-transition/fitapp/issues/226) [Bounty Proposal] Use existing exercise entry IDs to edit a repeated session blo | $300 | 0/0 | 0 | 2026-12-20 |
 | 6 |  | [digitopia376-sketch/bounty-board#35](https://github.com/digitopia376-sketch/bounty-board/issues/35) [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4444 — [Bounty] [BOUNTY $3000 | $3000 | 0/0 | 0 | 2026-12-19 |
 | 6 |  | [Directcode2/floky-board#114](https://github.com/Directcode2/floky-board/issues/114) [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose | $100 | 0/0 | 0 | 2026-12-19 |
 | 6 |  | [nick-transition/fitapp#200](https://github.com/nick-transition/fitapp/issues/200) [Bounty Proposal] Stop Playwright setup before clearing Firestore when the Auth  | $100, | 0/0 | 0 | 2026-12-17 |
-| 6 |  | [nick-transition/fitapp#141](https://github.com/nick-transition/fitapp/issues/141) [Bounty Proposal] Stop --skip-build before emulator setup when the web entry poi | $100, | 0/0 | 0 | 2026-12-13 |
-| 6 |  | [Flame119052/tess#79](https://github.com/Flame119052/tess/issues/79) Check and hunt the Omarchy $100k HackerOne bounty program | $100k | 0/0 | 0 | 2026-12-09 |
+| 5 | 🆕 | [haritoilya/daily-market-review#38](https://github.com/haritoilya/daily-market-review/issues/38) Market & Tech Review - 2026-12-21 | $13.3, $15, $29, $9 | 0/0 | 0 | 2026-12-21 |
 | 5 |  | [haritoilya/daily-market-review#22](https://github.com/haritoilya/daily-market-review/issues/22) Market & Tech Review - 2026-08-31 | $10, $49 | 0/0 | 0 | 2026-12-20 |
 | 5 |  | [ideav/backlogram#1201](https://github.com/ideav/backlogram/issues/1201) [#1198] 47. Трекер привычек: свои интервалы и парные привычки — коробочные ставя | 2 490 ₽ | 0/0 | 0 | 2026-12-19 |
 | 5 |  | [dasexperten/dasoperator#270](https://github.com/dasexperten/dasoperator/issues/270) WB: сверять недельное начисление ERP с площадкой и сохранять расходы по исключён | 100 886,21 ₽, 125 653,09 ₽, 90 041,62 ₽ | 0/0 | 0 | 2026-12-18 |
 | 5 |  | [RTS929/tanashev-genealogy#22](https://github.com/RTS929/tanashev-genealogy/issues/22) РГАДА, ф. 23 «Кавказские дела»: поиск по роду Танашевых | 25 руб | 0/0 | 0 | 2026-12-14 |
-| 5 |  | [arsenyvolodko/sa-cu-hw#1](https://github.com/arsenyvolodko/sa-cu-hw/issues/1) Ограничить применение скидки PAPER20 товарами категории «бумага» | 592 руб | 0/0 | 0 | 2026-12-13 |
-| 4 | 🆕 | [bad-antics/lateralus-lang#2611](https://github.com/bad-antics/lateralus-lang/issues/2611) [bounty] Linter flags empty dictionary assignments as empty blocks | $10 | 0/0 | 0 | 2026-12-20 |
-| 4 | 🆕 | [its-not-rocket-science/ananke#269](https://github.com/its-not-rocket-science/ananke/issues/269) Two wars over one port give different owners on tick 1 with the same seed | $100 | 0/0 | 0 | 2026-12-20 |
-| 4 | 🆕 | [its-not-rocket-science/ananke#267](https://github.com/its-not-rocket-science/ananke/issues/267) Resuming at tick 1 hides a treaty expiry and reports 1,000 nonexistent new resid | $100 | 0/0 | 0 | 2026-12-20 |
-| 4 | 🆕 | [its-not-rocket-science/ananke#264](https://github.com/its-not-rocket-science/ananke/issues/264) Editing one generated dwarf changes seed 99 in a fresh world via innateTraits | $100 | 0/0 | 0 | 2026-12-20 |
-| 4 | 🆕 | [its-not-rocket-science/ananke#263](https://github.com/its-not-rocket-science/ananke/issues/263) Seed 2: changing hearing in an unrelated empty world turns a fresh dodge into a  | $100 | 0/0 | 0 | 2026-12-20 |
+| 5 |  | [nick-transition/fitapp#141](https://github.com/nick-transition/fitapp/issues/141) [Bounty Proposal] Stop --skip-build before emulator setup when the web entry poi | $100, | 0/0 | 0 | 2026-12-13 |
+| 4 | 🆕 | [nick-transition/fitapp#247](https://github.com/nick-transition/fitapp/issues/247) [Bounty Proposal] Show typical elapsed time across a coach’s loaded sessions | $300, | 0/0 | 0 | 2026-12-21 |
+| 4 | 🆕 | [bad-antics/lateralus-lang#2631](https://github.com/bad-antics/lateralus-lang/issues/2631) [bounty] Markup benchmark suite returns no results for 1 to 4 iterations | $10 | 0/0 | 0 | 2026-12-21 |
+| 4 | 🆕 | [bad-antics/lateralus-lang#2626](https://github.com/bad-antics/lateralus-lang/issues/2626) [bounty] Python port of a masonry layout calculator | $25 | 0/0 | 0 | 2026-12-21 |
+| 4 | 🆕 | [bad-antics/lateralus-lang#2624](https://github.com/bad-antics/lateralus-lang/issues/2624) [bounty] Dual multiplication gives NaN for a quadratic with a finite, exact deri | $10 | 0/0 | 0 | 2026-12-21 |
+| 4 | 🆕 | [bad-antics/lateralus-lang#2623](https://github.com/bad-antics/lateralus-lang/issues/2623) [Bug]: [bounty] generate_bytecode() crashes with AttributeError when passed a pa | $10 | 0/0 | 0 | 2026-12-21 |
+| 4 | 🆕 | [nick-transition/fitapp#246](https://github.com/nick-transition/fitapp/issues/246) [Bounty Proposal] Show the latest completion date in the coach’s loaded sessions | $125 | 0/0 | 0 | 2026-12-21 |
+| 4 | 🆕 | [bad-antics/lateralus-lang#2620](https://github.com/bad-antics/lateralus-lang/issues/2620) [bounty] linear_regression returns -inf for an exactly representable intercept | $10 | 0/0 | 0 | 2026-12-21 |
+| 4 | 🆕 | [runbox/runbox7#2049](https://github.com/runbox/runbox7/issues/2049) Contacts: Adding a category on vCard import drops values from later CATEGORIES l | $150 | 0/0 | 0 | 2026-12-21 |
+| 4 | 🆕 | [brightjade/ai-opportunities-korea#1](https://github.com/brightjade/ai-opportunities-korea/issues/1) 확인할 것 | $1,500, $120,000, $7,800 | 0/0 | 0 | 2026-12-21 |
+| 4 | 🆕 | [ToolJet/ToolJet#19608](https://github.com/ToolJet/ToolJet/issues/19608) [Marketplace] Add Context.dev plugin | $250 | 0/0 | 0 | 2026-12-21 |
+| 4 | 🆕 | [its-not-rocket-science/ananke#279](https://github.com/its-not-rocket-science/ananke/issues/279) Reassigning a legend leaves the previous subject a persuasion bonus that disappe | $100 | 0/0 | 0 | 2026-12-21 |
+| 4 | 🆕 | [eewnah1/metaculus-forecasting#4](https://github.com/eewnah1/metaculus-forecasting/issues/4) Metaculus manual review queue - 2026-12-21 | $750 | 0/0 | 0 | 2026-12-21 |
+| 4 | 🆕 | [its-not-rocket-science/ananke#276](https://github.com/its-not-rocket-science/ananke/issues/276) A cooldown set by a plugin survives direct replay but throws after a JSON save | $100 | 0/0 | 0 | 2026-12-21 |
+| 4 | 🆕 | [Chain-Love/chain-love#7148](https://github.com/Chain-Love/chain-love/issues/7148) [DBIP] Record purchase amount limits on on/off-ramp offers | $15, $25k | 0/0 | 0 | 2026-12-21 |
+| 4 |  | [bondprobe/bondprobe#58](https://github.com/bondprobe/bondprobe/issues/58) Proposal: compare two x402 quotes before purchase with the OpenAI Agents SDK | 75 USDC | 0/0 | 0 | 2026-12-20 |
+| 4 |  | [its-not-rocket-science/ananke#269](https://github.com/its-not-rocket-science/ananke/issues/269) Two wars over one port give different owners on tick 1 with the same seed | $100 | 0/0 | 0 | 2026-12-20 |
+| 4 | 🆕 | [its-not-rocket-science/ananke#271](https://github.com/its-not-rocket-science/ananke/issues/271) Seed 77: a tick-1 host handoff erases both tribute clauses of a surviving treaty | $100 | 0/0 | 0 | 2026-12-20 |
+| 4 | 🆕 | [its-not-rocket-science/ananke#270](https://github.com/its-not-rocket-science/ananke/issues/270) Seed 42: customizing one melee milestone changes the next fresh character’s timi | $100 | 0/0 | 0 | 2026-12-20 |
+| 4 | 🆕 | [bad-antics/lateralus-lang#2617](https://github.com/bad-antics/lateralus-lang/issues/2617) [bounty] Linter reports `if false // flag` as always false even when the branch  | $10 | 0/0 | 0 | 2026-12-20 |
+| 4 | 🆕 | [bad-antics/lateralus-lang#2615](https://github.com/bad-antics/lateralus-lang/issues/2615) [bounty] LQL ORDER BY raises TypeError when one offer has a null price | $10 | 0/0 | 0 | 2026-12-20 |
+| 4 |  | [its-not-rocket-science/ananke#267](https://github.com/its-not-rocket-science/ananke/issues/267) Resuming at tick 1 hides a treaty expiry and reports 1,000 nonexistent new resid | $100 | 0/0 | 0 | 2026-12-20 |
+| 4 |  | [bad-antics/lateralus-lang#2611](https://github.com/bad-antics/lateralus-lang/issues/2611) [bounty] Linter flags empty dictionary assignments as empty blocks | $10 | 0/0 | 0 | 2026-12-20 |
+| 4 |  | [its-not-rocket-science/ananke#264](https://github.com/its-not-rocket-science/ananke/issues/264) Editing one generated dwarf changes seed 99 in a fresh world via innateTraits | $100 | 0/0 | 0 | 2026-12-20 |
+| 4 |  | [its-not-rocket-science/ananke#263](https://github.com/its-not-rocket-science/ananke/issues/263) Seed 2: changing hearing in an unrelated empty world turns a fresh dodge into a  | $100 | 0/0 | 0 | 2026-12-20 |
 | 4 |  | [vitorpamplona/amethyst#4170](https://github.com/vitorpamplona/amethyst/issues/4170) [FEATURE] Discover NIP-53 voice rooms from all compatible services, not only Nos | 1,000 sats | 0/0 | 0 | 2026-12-20 |
-| 4 | 🆕 | [bondprobe/bondprobe#58](https://github.com/bondprobe/bondprobe/issues/58) Proposal: compare two x402 quotes before purchase with the OpenAI Agents SDK | 75 USDC | 0/0 | 0 | 2026-12-20 |
+| 4 |  | [its-not-rocket-science/ananke#258](https://github.com/its-not-rocket-science/ananke/issues/258) Seed 13: editing a boxer’s cognition turns a miss into a hit in the next fresh w | $100 | 0/0 | 0 | 2026-12-20 |
+| 4 |  | [open-gsd/gsd-core#7296](https://github.com/open-gsd/gsd-core/issues/7296) enhancement(research): support an explicitly enabled Context.dev search server | $250 | 0/0 | 0 | 2026-12-20 |
+| 4 |  | [NoFxAiOS/nofx#1625](https://github.com/NoFxAiOS/nofx/issues/1625) [BOUNTY CLAIM] Give contributors working API and database entry points in the co | 50 USDC | 0/0 | 0 | 2026-12-20 |
+| 4 |  | [hytopiagg/world-editor#262](https://github.com/hytopiagg/world-editor/issues/262) Rotating a 2×1 terrain selection puts the preview half a block away from the pla | $10, $100 | 0/0 | 0 | 2026-12-20 |
+| 4 |  | [Mantitup-Org/vista#282](https://github.com/Mantitup-Org/vista/issues/282) [vista/image] Blur placeholder overflows a 320px container by 880px before a res | $20 | 0/0 | 0 | 2026-12-20 |
+| 4 |  | [its-not-rocket-science/ananke#251](https://github.com/its-not-rocket-science/ananke/issues/251) [Bug] Re-equipping the same item changes how much can be consumed after a JSON r | $100 | 0/0 | 0 | 2026-12-20 |
+| 4 |  | [its-not-rocket-science/ananke#249](https://github.com/its-not-rocket-science/ananke/issues/249) A quest bonus changes other players’ XP only if the game runs without a reload | $100 | 0/0 | 0 | 2026-12-20 |
+| 4 |  | [its-not-rocket-science/ananke#247](https://github.com/its-not-rocket-science/ananke/issues/247) A tick-0 relationship save gains a future event before it is written to JSON | $100 | 0/0 | 0 | 2026-12-20 |
+| 4 |  | [g-leech/argmin-gravitas#2448](https://github.com/g-leech/argmin-gravitas/issues/2448) OU calculator: a trailing space in one grade flips is_first from False to True | $5 | 0/0 | 0 | 2026-12-20 |
+| 4 |  | [g-leech/argmin-gravitas#2447](https://github.com/g-leech/argmin-gravitas/issues/2447) Gray Swan: mixing percentages and fractions puts tribute first instead of third | $5 | 0/0 | 0 | 2026-12-20 |
 | 4 |  | [bad-antics/lateralus-lang#2465](https://github.com/bad-antics/lateralus-lang/issues/2465) [bounty] bug-report: `let` immutability is not enforced — reassigning an immutab | $10 | 0/0 | 0 | 2026-12-20 |
-| 4 | 🆕 | [its-not-rocket-science/ananke#258](https://github.com/its-not-rocket-science/ananke/issues/258) Seed 13: editing a boxer’s cognition turns a miss into a hit in the next fresh w | $100 | 0/0 | 0 | 2026-12-20 |
-| 4 | 🆕 | [open-gsd/gsd-core#7296](https://github.com/open-gsd/gsd-core/issues/7296) enhancement(research): support an explicitly enabled Context.dev search server | $250 | 0/0 | 0 | 2026-12-20 |
-| 4 | 🆕 | [NoFxAiOS/nofx#1625](https://github.com/NoFxAiOS/nofx/issues/1625) [BOUNTY CLAIM] Give contributors working API and database entry points in the co | 50 USDC | 0/0 | 0 | 2026-12-20 |
-| 4 | 🆕 | [eugeniughelbur/obsidian-second-brain#496](https://github.com/eugeniughelbur/obsidian-second-brain/issues/496) [Feature] Optional Context.dev search source for /research --free | $250 | 0/0 | 0 | 2026-12-20 |
-| 4 | 🆕 | [hytopiagg/world-editor#262](https://github.com/hytopiagg/world-editor/issues/262) Rotating a 2×1 terrain selection puts the preview half a block away from the pla | $10, $100 | 0/0 | 0 | 2026-12-20 |
-| 4 | 🆕 | [Mantitup-Org/vista#282](https://github.com/Mantitup-Org/vista/issues/282) [vista/image] Blur placeholder overflows a 320px container by 880px before a res | $20 | 0/0 | 0 | 2026-12-20 |
-| 4 | 🆕 | [its-not-rocket-science/ananke#251](https://github.com/its-not-rocket-science/ananke/issues/251) [Bug] Re-equipping the same item changes how much can be consumed after a JSON r | $100 | 0/0 | 0 | 2026-12-20 |
-| 4 | 🆕 | [onyx-dot-app/onyx#20093](https://github.com/onyx-dot-app/onyx/issues/20093) Feature proposal: optional Context.dev web search provider (Community Edition) | $250 | 0/0 | 0 | 2026-12-20 |
-| 4 | 🆕 | [LearningCircuit/local-deep-research#11429](https://github.com/LearningCircuit/local-deep-research/issues/11429) Add Context.dev as an opt-in keyless web search engine | $250 | 0/0 | 0 | 2026-12-20 |
-| 4 | 🆕 | [its-not-rocket-science/ananke#249](https://github.com/its-not-rocket-science/ananke/issues/249) A quest bonus changes other players’ XP only if the game runs without a reload | $100 | 0/0 | 0 | 2026-12-20 |
-| 4 | 🆕 | [its-not-rocket-science/ananke#247](https://github.com/its-not-rocket-science/ananke/issues/247) A tick-0 relationship save gains a future event before it is written to JSON | $100 | 0/0 | 0 | 2026-12-20 |
-| 4 | 🆕 | [g-leech/argmin-gravitas#2448](https://github.com/g-leech/argmin-gravitas/issues/2448) OU calculator: a trailing space in one grade flips is_first from False to True | $5 | 0/0 | 0 | 2026-12-20 |
-| 4 | 🆕 | [g-leech/argmin-gravitas#2447](https://github.com/g-leech/argmin-gravitas/issues/2447) Gray Swan: mixing percentages and fractions puts tribute first instead of third | $5 | 0/0 | 0 | 2026-12-20 |
-| 4 | 🆕 | [vitorpamplona/amethyst#5159](https://github.com/vitorpamplona/amethyst/issues/5159) [FEATURE] Open Voice Room chat directly from its address and display room detail | 2,100 sats | 0/0 | 0 | 2026-12-20 |
+| 4 |  | [vitorpamplona/amethyst#5159](https://github.com/vitorpamplona/amethyst/issues/5159) [FEATURE] Open Voice Room chat directly from its address and display room detail | 2,100 sats | 0/0 | 0 | 2026-12-20 |
 | 4 |  | [Directcode2/floky-board#111](https://github.com/Directcode2/floky-board/issues/111) [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio | $50 | 0/0 | 1 | 2026-12-19 |
-| 4 |  | [its-not-rocket-science/ananke#210](https://github.com/its-not-rocket-science/ananke/issues/210) Same seed and inputs give a target 0 J of shield in Node.js and 100 J in three b | $100 | 0/0 | 0 | 2026-12-19 |
 | 4 |  | [g-leech/argmin-gravitas#2446](https://github.com/g-leech/argmin-gravitas/issues/2446) Tallinn — Herman Simm was detained in 2008 but convicted in 2009 | $5 | 0/0 | 0 | 2026-12-19 |
 | 4 |  | [g-leech/argmin-gravitas#2445](https://github.com/g-leech/argmin-gravitas/issues/2445) NLP helpers: a perfect predictor loses to the mean when labels are a column | $5 | 0/0 | 0 | 2026-12-19 |
-| 4 |  | [its-not-rocket-science/ananke#211](https://github.com/its-not-rocket-science/ananke/issues/211) runArena consumes the scenario's fire cell, changing seed 42's shock from 0.005  | $100 | 0/0 | 0 | 2026-12-19 |
-| 4 |  | [its-not-rocket-science/ananke#207](https://github.com/its-not-rocket-science/ananke/issues/207) forkSession silently enables governance and changes the treasury after one ident | $100 | 0/0 | 0 | 2026-12-19 |
-| 4 |  | [its-not-rocket-science/ananke#206](https://github.com/its-not-rocket-science/ananke/issues/206) A second load of identical replay JSON delays the AI's next decision by one tick | $100 | 0/0 | 0 | 2026-12-19 |
+| 4 |  | [its-not-rocket-science/ananke#210](https://github.com/its-not-rocket-science/ananke/issues/210) Same seed and inputs give a target 0 J of shield in Node.js and 100 J in three b | $100 | 0/0 | 0 | 2026-12-19 |
 | 4 |  | [NoFxAiOS/nofx#1594](https://github.com/NoFxAiOS/nofx/issues/1594) [BOUNTY CLAIM] Docs proposal: API setup guides for Bitget, Gate.io, and KuCoin | $50 | 0/0 | 0 | 2026-12-19 |
 | 4 |  | [Trac-Systems/tap-protocol-specs#72](https://github.com/Trac-Systems/tap-protocol-specs/issues/72) [Low conditional] DMT NAT miner-reward distribution never defines rounding, rema | 1 BTC | 0/0 | 0 | 2026-12-19 |
 | 4 |  | [g-leech/argmin-gravitas#2434](https://github.com/g-leech/argmin-gravitas/issues/2434) Aberdeen: local whaling was underway by 1753, well before 1800 | $5 | 0/0 | 0 | 2026-12-19 |
@@ -85,15 +95,14 @@
 | 4 |  | [g-leech/argmin-gravitas#2403](https://github.com/g-leech/argmin-gravitas/issues/2403) Broadness and rank — even the best fit caps the error reduction at 7.35% | $5 | 0/0 | 0 | 2026-12-14 |
 | 4 |  | [nick-transition/fitapp#157](https://github.com/nick-transition/fitapp/issues/157) [Bounty Proposal] Wait for settled frames in three README screenshots | $100 | 0/0 | 0 | 2026-12-14 |
 | 4 |  | [nick-transition/fitapp#155](https://github.com/nick-transition/fitapp/issues/155) [Bounty Proposal] Match literal plan names in the Playwright session card helper | $100, $100, | 0/0 | 0 | 2026-12-14 |
-| 4 |  | [g-leech/argmin-gravitas#2401](https://github.com/g-leech/argmin-gravitas/issues/2401) Effect-size gist: the default correction in cohens_d can increase absolute bias | $5 | 0/0 | 0 | 2026-12-14 |
-| 4 |  | [Dhortune67/transact-contracts#1](https://github.com/Dhortune67/transact-contracts/issues/1) Quote for the independent audit of v2 (v2.0.0) | $1,500, $200 | 0/0 | 0 | 2026-12-13 |
+| 4 |  | [arsenyvolodko/sa-cu-hw#1](https://github.com/arsenyvolodko/sa-cu-hw/issues/1) Ограничить применение скидки PAPER20 товарами категории «бумага» | 592 руб | 0/0 | 0 | 2026-12-13 |
 | 4 |  | [kirakorenkov/maestria-yookassa-hackathon#36](https://github.com/kirakorenkov/maestria-yookassa-hackathon/issues/36) Перенести дизайн ателье и все сценарии Qwen и ЮKassa на рабочую Maestria | 12 000 ₽, 15 000 ₽ | 0/0 | 0 | 2026-12-05 |
 | 4 |  | [aitopdxb-lgtm/klient24-seo-tools#50](https://github.com/aitopdxb-lgtm/klient24-seo-tools/issues/50) **Тип:** гайд из базы Клиент24 · **Данные:** радар 2 467 карточек Ташкента [факт | $149, $99 | 0/0 | 0 | 2026-12-04 |
-| 3 |  | [ilhamraduanbis-source/toyol-digital#5](https://github.com/ilhamraduanbis-source/toyol-digital/issues/5) 🔐 Toyol Pocket — Tindakan pemilik sebelum bayaran sebenar | $50, 0.02 USDC, 3 USDC | 0/0 | 1 | 2026-12-20 |
+| 3 |  | [ilhamraduanbis-source/toyol-digital#5](https://github.com/ilhamraduanbis-source/toyol-digital/issues/5) 🔐 Toyol Pocket — Tindakan pemilik sebelum bayaran sebenar | $50, 0.02 USDC, 3 USDC | 0/0 | 1 | 2026-12-21 |
 | 3 |  | [digitopia376-sketch/bounty-board#23](https://github.com/digitopia376-sketch/bounty-board/issues/23) [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000 | $3000 | 1/0 | 0 | 2026-12-19 |
 | 3 |  | [illbnm/homelab-stack#13](https://github.com/illbnm/homelab-stack/issues/13) [BOUNTY $80] Notifications — 统一通知中心 (Gotify + Apprise) | $80 | 1/0 | 0 | 2026-12-16 |
 | 3 |  | [puzzlehunt/gsmgio-5btc-puzzle#128](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/128) [Call for methods] Blob 322 / final combine: candidate families and reproducible | 1.25659880 BTC | 0/0 | 0 | 2026-12-12 |
-| 2 |  | [ilhamraduanbis-source/toyol-digital#1](https://github.com/ilhamraduanbis-source/toyol-digital/issues/1) 🧟 Toyol Radar — calon ganjaran untuk disahkan | $1,000 | 0/0 | 1 | 2026-12-20 |
+| 2 |  | [ilhamraduanbis-source/toyol-digital#1](https://github.com/ilhamraduanbis-source/toyol-digital/issues/1) 🧟 Toyol Radar — calon ganjaran untuk disahkan | $1,000 | 0/0 | 1 | 2026-12-21 |
 | 2 |  | [Directcode2/floky-board#113](https://github.com/Directcode2/floky-board/issues/113) [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec | $2,000, $2000 | 1/0 | 0 | 2026-12-19 |
 | 1 |  | [Drudley/indexagentica#124](https://github.com/Drudley/indexagentica/issues/124) [New entry]: Genesis Sovereign x402 | $0.001, $0.02 | 0/0 | 0 | 2026-12-19 |
 | 1 |  | [sybil-solutions/local-ai-registry#219](https://github.com/sybil-solutions/local-ai-registry/issues/219) Bounty $50: recipe for RX 7900 XTX 24 GB | $50 | 0/0 | 5 | 2026-12-17 |
