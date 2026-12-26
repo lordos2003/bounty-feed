@@ -1,48 +1,48 @@
-08:36:38 [ 24] p1 вознаграждение (unique so far: 24)
-08:36:46 [  1] p1 оплачу (unique so far: 25)
-08:36:56 [100] p1 оплата задачи (unique so far: 120)
-08:37:05 [ 32] p2 оплата задачи (unique so far: 151)
-08:37:13 [  1] p1 награда руб (unique so far: 152)
-08:37:23 [100] p1 bounty ₽ (unique so far: 246)
-08:37:33 [100] p2 bounty ₽ (unique so far: 333)
-08:37:42 [100] p1 bounty language:python (unique so far: 352)
-08:37:52 [100] p2 bounty language:python (unique so far: 434)
-08:38:02 [100] p1 bounty language:javascript (unique so far: 483)
-08:38:11 [100] p2 bounty language:javascript (unique so far: 563)
-08:38:21 [100] p1 bounty language:typescript (unique so far: 622)
-08:38:31 [100] p2 bounty language:typescript (unique so far: 719)
-08:38:41 [100] p1 bounty playwright (unique so far: 783)
-08:38:50 [ 15] p2 bounty playwright (unique so far: 796)
-08:38:59 [ 35] p1 bounty scraper (unique so far: 806)
-08:39:09 [100] p1 bounty automation (unique so far: 842)
-08:39:18 [100] p2 bounty automation (unique so far: 876)
-08:39:28 [ 48] p1 label:"💎 Bounty" (unique so far: 879)
-08:39:37 [ 50] p1 "💎 Bounty" in:comments (unique so far: 879)
-08:39:46 [100] p1 label:bounty (unique so far: 913)
-08:39:55 [100] p2 label:bounty (unique so far: 976)
-08:40:03 [  5] p1 label:reward (unique so far: 979)
-08:40:12 [ 22] p1 bounty XMR (unique so far: 984)
-08:40:21 [ 60] p1 bounty sats (unique so far: 1004)
-08:40:30 [  9] p1 bounty reward in:title (unique so far: 1013)
-08:40:39 [100] p1 bounty USDC (unique so far: 1025)
-08:40:49 [100] p1 bounty USDT (unique so far: 1059)
-08:40:59 [100] p1 "/bounty" in:comments (unique so far: 1059)
-08:41:08 [100] p1 "bounty:" in:title (unique so far: 1061)
-08:41:18 [100] p1 "[bounty" in:title (unique so far: 1061)
-08:41:18 search finished: 1061 unique issues, 289s elapsed; excluded by filters (with repeats): {'deadline': 6, 'text': 12, 'title': 73, 'owner': 318, 'repo': 67, 'label': 4}
-08:42:08 enriched 50/700
-08:42:54 enriched 100/700
-08:43:41 enriched 150/700
-08:44:29 enriched 200/700
-08:45:15 enriched 250/700
-08:45:56 enriched 300/700
-08:46:35 enriched 350/700
-08:47:18 enriched 400/700
-08:48:02 enriched 450/700
-08:48:47 enriched 500/700
-08:49:31 enriched 550/700
-08:50:19 enriched 600/700
-08:51:04 enriched 650/700
-08:51:44 enriched 700/700
-08:51:45 not enriched: {'limit': 361, 'time': 0}
-08:51:45 done: 1061 results, 193 new, enriched 700, 916s total
+18:56:24 [ 23] p1 вознаграждение (unique so far: 23)
+18:56:32 [  1] p1 оплачу (unique so far: 24)
+18:56:42 [100] p1 оплата задачи (unique so far: 119)
+18:56:51 [ 35] p2 оплата задачи (unique so far: 153)
+18:56:59 [  1] p1 награда руб (unique so far: 154)
+18:57:09 [100] p1 bounty ₽ (unique so far: 246)
+18:57:19 [100] p2 bounty ₽ (unique so far: 337)
+18:57:29 [100] p1 bounty language:python (unique so far: 343)
+18:57:38 [100] p2 bounty language:python (unique so far: 433)
+18:57:48 [100] p1 bounty language:javascript (unique so far: 491)
+18:57:57 [100] p2 bounty language:javascript (unique so far: 569)
+18:58:07 [100] p1 bounty language:typescript (unique so far: 637)
+18:58:17 [100] p2 bounty language:typescript (unique so far: 731)
+18:58:27 [100] p1 bounty playwright (unique so far: 794)
+18:58:35 [ 17] p2 bounty playwright (unique so far: 809)
+18:58:44 [ 36] p1 bounty scraper (unique so far: 819)
+18:58:54 [100] p1 bounty automation (unique so far: 847)
+18:59:04 [100] p2 bounty automation (unique so far: 882)
+18:59:13 [ 48] p1 label:"💎 Bounty" (unique so far: 885)
+18:59:22 [ 50] p1 "💎 Bounty" in:comments (unique so far: 885)
+18:59:31 [100] p1 label:bounty (unique so far: 926)
+18:59:40 [100] p2 label:bounty (unique so far: 972)
+18:59:49 [  5] p1 label:reward (unique so far: 975)
+18:59:58 [ 23] p1 bounty XMR (unique so far: 981)
+19:00:07 [ 60] p1 bounty sats (unique so far: 1001)
+19:00:15 [ 10] p1 bounty reward in:title (unique so far: 1010)
+19:00:25 [100] p1 bounty USDC (unique so far: 1022)
+19:00:35 [100] p1 bounty USDT (unique so far: 1055)
+19:00:45 [100] p1 "/bounty" in:comments (unique so far: 1056)
+19:00:54 [100] p1 "bounty:" in:title (unique so far: 1056)
+19:01:04 [100] p1 "[bounty" in:title (unique so far: 1056)
+19:01:04 search finished: 1056 unique issues, 289s elapsed; excluded by filters (with repeats): {'deadline': 6, 'owner': 325, 'repo': 67, 'title': 67, 'text': 6, 'label': 3}
+19:01:56 enriched 50/700
+19:02:40 enriched 100/700
+19:03:23 enriched 150/700
+19:04:06 enriched 200/700
+19:04:52 enriched 250/700
+19:05:33 enriched 300/700
+19:06:13 enriched 350/700
+19:06:53 enriched 400/700
+19:07:41 enriched 450/700
+19:08:29 enriched 500/700
+19:09:17 enriched 550/700
+19:10:04 enriched 600/700
+19:10:48 enriched 650/700
+19:11:32 enriched 700/700
+19:11:33 not enriched: {'limit': 356, 'time': 0}
+19:11:33 done: 1056 results, 288 new, enriched 700, 918s total
