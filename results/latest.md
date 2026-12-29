@@ -1,5 +1,5 @@
-# Bounty feed — 2026-12-28T09:44:16+00:00
-Всего: 1071, новых сегодня: 217
+# Bounty feed — 2026-12-28T23:51:24+00:00
+Всего: 1022, новых сегодня: 254
 
 | score | new | issue | amounts | PR open/merged | claims | updated |
 |---|---|---|---|---|---|---|
@@ -24,14 +24,14 @@
 | 7 |  | [alwaystrueio/devx-bounties#13](https://github.com/alwaystrueio/devx-bounties/issues/13) [Bounty] Export usable CIP-57 redeemer schemas - OpShin | 750 USD | 0/0 | 0 | 2026-12-28 |
 | 7 |  | [alwaystrueio/devx-bounties#9](https://github.com/alwaystrueio/devx-bounties/issues/9) [Bounty] Add chained transaction validation - Cquisitor | 2500 USD | 0/0 | 0 | 2026-12-28 |
 | 7 |  | [illbnm/homelab-stack#14](https://github.com/illbnm/homelab-stack/issues/14) [BOUNTY $200] Testing — 自动化测试套件 | $200, $280 | 0/0 | 0 | 2026-12-27 |
-| 7 |  | [Bx1-dev/bounty-board#5](https://github.com/Bx1-dev/bounty-board/issues/5) [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.linea | $3000 | 0/0 | 0 | 2026-12-26 |
 | 7 |  | [Bx1-dev/bounty-board#23](https://github.com/Bx1-dev/bounty-board/issues/23) [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000 | $3000 | 0/0 | 0 | 2026-12-26 |
-| 6 | 🆕 | [Bx1-dev/bounty-board#181](https://github.com/Bx1-dev/bounty-board/issues/181) [BOUNTY $250] bad-antics/lateralus-lang#3242 — [bounty] benchmark-ingest | $250 | 0/0 | 0 | 2026-12-28 |
-| 6 | 🆕 | [amirmomeni177/bounty-watch#178](https://github.com/amirmomeni177/bounty-watch/issues/178) New in-scope 2026-12-28: 1 program(s) added targets | $1000 | 0/0 | 0 | 2026-12-28 |
+| 6 |  | [itzebe/blackheart-public#12](https://github.com/itzebe/blackheart-public/issues/12) [bounty-watch] policy-blocked | $10,000, $150, $2,000, $50, $500, $8,730 | 0/0 | 0 | 2026-12-28 |
+| 6 | 🆕 | [Bx1-dev/bounty-board#192](https://github.com/Bx1-dev/bounty-board/issues/192) [BOUNTY $25] bad-antics/lateralus-lang#3283 — [bounty] stdlib.influx_line tutori | $25 | 0/0 | 0 | 2026-12-28 |
+| 6 | 🆕 | [Bx1-dev/bounty-board#186](https://github.com/Bx1-dev/bounty-board/issues/186) [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 — [$50 bounty] Kamra + To | $100, $50 | 0/0 | 0 | 2026-12-28 |
+| 6 | 🆕 | [Bx1-dev/bounty-board#184](https://github.com/Bx1-dev/bounty-board/issues/184) [BOUNTY $25] bad-antics/lateralus-lang#3258 — [bounty] stdlib.csv tutorial — rep | $25 | 0/0 | 0 | 2026-12-28 |
 | 6 | 🆕 | [Bx1-dev/bounty-board#180](https://github.com/Bx1-dev/bounty-board/issues/180) [BOUNTY $25] bad-antics/lateralus-lang#3220 — [bounty] wheel-primes: Python-to-L | $25 | 0/0 | 0 | 2026-12-28 |
+| 6 | 🆕 | [Bx1-dev/bounty-board#175](https://github.com/Bx1-dev/bounty-board/issues/175) [BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked | $2665.98 | 0/0 | 0 | 2026-12-28 |
 | 6 | 🆕 | [Bx1-dev/bounty-board#174](https://github.com/Bx1-dev/bounty-board/issues/174) [BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50) | $200, $50 | 0/0 | 0 | 2026-12-28 |
-| 6 | 🆕 | [nick-transition/fitapp#334](https://github.com/nick-transition/fitapp/issues/334) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) Open Source Strategy — $100 | $100 | 0/0 | 0 | 2026-12-28 |
-| 6 | 🆕 | [Arrow-air/website#308](https://github.com/Arrow-air/website/issues/308) [Bounty Proposal][Content] Simplified Chinese (zh-CN) Bounty guide (What are Bou | 50 USDC | 0/0 | 0 | 2026-12-28 |
 | 6 | 🆕 | [Bx1-dev/bounty-board#173](https://github.com/Bx1-dev/bounty-board/issues/173) [BOUNTY $25] bad-antics/lateralus-lang#3169 — [bounty] leibniz-pi | $25 | 0/0 | 0 | 2026-12-27 |
 | 6 |  | [Bx1-dev/bounty-board#169](https://github.com/Bx1-dev/bounty-board/issues/169) [BOUNTY $25] bad-antics/lateralus-lang#3125 — [bounty] Python port — sprinkler c | $25 | 0/0 | 0 | 2026-12-27 |
 | 6 |  | [Bx1-dev/bounty-board#164](https://github.com/Bx1-dev/bounty-board/issues/164) [BOUNTY $25] bad-antics/lateralus-lang#3077 — [bounty] dict_encoding tutorial: w | $25 | 0/0 | 0 | 2026-12-27 |
@@ -45,111 +45,111 @@
 | 6 |  | [Bx1-dev/bounty-board#156](https://github.com/Bx1-dev/bounty-board/issues/156) [BOUNTY $150] bad-antics/lateralus-lang#3051 — [bounty] rosetta-20 | $150 | 0/0 | 0 | 2026-12-27 |
 | 6 |  | [Bx1-dev/bounty-board#155](https://github.com/Bx1-dev/bounty-board/issues/155) [BOUNTY $25] bad-antics/lateralus-lang#3037 — [bounty] Python port — raster coas | $25 | 0/0 | 0 | 2026-12-27 |
 | 6 |  | [Bx1-dev/bounty-board#154](https://github.com/Bx1-dev/bounty-board/issues/154) [BOUNTY $100] UniflexAI/tinynav#310 — MPC alternative for the control-node bount | $100 | 0/0 | 0 | 2026-12-27 |
-| 6 |  | [Bx1-dev/bounty-board#135](https://github.com/Bx1-dev/bounty-board/issues/135) [BOUNTY $25] bad-antics/lateralus-lang#2905 — [bounty] Is the $25 Python port op | $25 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#65](https://github.com/Bx1-dev/bounty-board/issues/65) [BOUNTY $150] bad-antics/lateralus-lang#2073 — [bounty] rosetta-20 | $150 | 0/0 | 0 | 2026-12-26 |
 | 6 |  | [Bx1-dev/bounty-board#153](https://github.com/Bx1-dev/bounty-board/issues/153) [BOUNTY $25] bad-antics/lateralus-lang#3016 — [bounty] Python port — Trading Ris | $25 | 0/0 | 0 | 2026-12-26 |
 | 6 |  | [nick-transition/fitapp#325](https://github.com/nick-transition/fitapp/issues/325) [Bounty Proposal][Docs] Indonesian (id) ROADMAP — $100 | $100, $200 | 0/0 | 0 | 2026-12-26 |
 | 6 |  | [Bx1-dev/bounty-board#152](https://github.com/Bx1-dev/bounty-board/issues/152) [BOUNTY $25] bad-antics/lateralus-lang#3009 — [Feature]: [bounty] Python port —  | $25 | 0/0 | 0 | 2026-12-26 |
 | 6 |  | [Bx1-dev/bounty-board#151](https://github.com/Bx1-dev/bounty-board/issues/151) [BOUNTY $25] bad-antics/lateralus-lang#3007 — [bounty] Python port — Cricket sco | $25 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#150](https://github.com/Bx1-dev/bounty-board/issues/150) [BOUNTY $25] bad-antics/lateralus-lang#3003 — [bounty] Python port — ISBN-13/ISS | $25 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#149](https://github.com/Bx1-dev/bounty-board/issues/149) [BOUNTY $25] bad-antics/lateralus-lang#2998 — [bounty] stdlib.serialize tutorial | $25 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#148](https://github.com/Bx1-dev/bounty-board/issues/148) [BOUNTY $100] UniflexAI/tinynav#304 — Control bounty: should a PID/MPC replay sc | $100 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#147](https://github.com/Bx1-dev/bounty-board/issues/147) [BOUNTY $35] UniflexAI/tinynav#302 — Control bounty: test the speed estimate whe | $35 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#145](https://github.com/Bx1-dev/bounty-board/issues/145) [BOUNTY $25] bad-antics/lateralus-lang#2987 — [bounty] Python port of a knitted  | $25 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#144](https://github.com/Bx1-dev/bounty-board/issues/144) [BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Ficti | $20000 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#136](https://github.com/Bx1-dev/bounty-board/issues/136) [BOUNTY $50] firecrawl/firecrawl#6679 — [Propuesta bounty] Ejemplo JS/Node: extr | $50 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#143](https://github.com/Bx1-dev/bounty-board/issues/143) [BOUNTY $25] bad-antics/lateralus-lang#2931 — [bounty] Is a Python port of a CNC | $25 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#141](https://github.com/Bx1-dev/bounty-board/issues/141) [BOUNTY $200] UniflexAI/tinynav#292 — [Bounty] Would desktop GPU benchmarks qual | $200 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#140](https://github.com/Bx1-dev/bounty-board/issues/140) [BOUNTY $35] UniflexAI/tinynav#290 — Control bounty: should shifting waypoint ti | $35 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#139](https://github.com/Bx1-dev/bounty-board/issues/139) [BOUNTY $25] bad-antics/lateralus-lang#2914 — [bounty] Python port — thread left | $25 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#138](https://github.com/Bx1-dev/bounty-board/issues/138) [BOUNTY $25] bad-antics/lateralus-lang#2912 — [bounty] Python port — mixed-row p | $25 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#137](https://github.com/Bx1-dev/bounty-board/issues/137) [BOUNTY $25] bad-antics/lateralus-lang#2910 — [bounty] Python port — batch photo | $25 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#134](https://github.com/Bx1-dev/bounty-board/issues/134) [BOUNTY $25] bad-antics/lateralus-lang#2901 — [bounty] Python port — Kubernetes  | $25 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#132](https://github.com/Bx1-dev/bounty-board/issues/132) [BOUNTY $25] bad-antics/lateralus-lang#2897 — [bounty] Eligibility check for a t | $25 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#131](https://github.com/Bx1-dev/bounty-board/issues/131) [BOUNTY $25] bad-antics/lateralus-lang#2896 — [bounty] Python port — cold-chain  | $25 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#129](https://github.com/Bx1-dev/bounty-board/issues/129) [BOUNTY $25] bad-antics/lateralus-lang#2884 — [bounty] Buishand range test — eli | $25 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#126](https://github.com/Bx1-dev/bounty-board/issues/126) [BOUNTY $25] bad-antics/lateralus-lang#2882 — [bounty] Python port — detect long | $25 | 0/0 | 0 | 2026-12-26 |
-| 6 |  | [Bx1-dev/bounty-board#123](https://github.com/Bx1-dev/bounty-board/issues/123) [BOUNTY $25] bad-antics/lateralus-lang#2863 — [bounty] Python port of a thermal  | $25 | 0/0 | 0 | 2026-12-25 |
 | 6 |  | [Directcode2/floky-board#117](https://github.com/Directcode2/floky-board/issues/117) [BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprob | $50 | 0/0 | 0 | 2026-12-24 |
 | 6 |  | [Directcode2/floky-board#116](https://github.com/Directcode2/floky-board/issues/116) [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent | $50 | 0/0 | 0 | 2026-12-24 |
 | 6 |  | [Twin-Ghosts/bounty-radar#5](https://github.com/Twin-Ghosts/bounty-radar/issues/5) [sn-bounty] MCP Muse vs Bitcoin Update #1: The Clanker Enters the Arena | $114.37, $45747.68, 250,000 sats | 0/0 | 0 | 2026-12-22 |
-| 5 |  | [Solizardking/Crust#559](https://github.com/Solizardking/Crust/issues/559) [Crust Client bounty] CL-03: Deterministic synthetic replay transcripts (0.25 SO | 0.25 SOL | 0/0 | 0 | 2026-12-28 |
-| 5 | 🆕 | [lqhuang/scala-native-http#17](https://github.com/lqhuang/scala-native-http/issues/17) [RFC] Call for feedback and suggestions for the first release | $200 | 0/0 | 0 | 2026-12-28 |
+| 5 | 🆕 | [Bx1-dev/bounty-board#195](https://github.com/Bx1-dev/bounty-board/issues/195) [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#7 — [$80 bounty] Kamra + To | $100, $80 | 0/0 | 1 | 2026-12-28 |
+| 5 | 🆕 | [yuzzihe/tongxin-hotel-lock-integration#7](https://github.com/yuzzihe/tongxin-hotel-lock-integration/issues/7) [$80 bounty] Kamra + Tongxin: checkout and card return integration | $80 | 0/0 | 0 | 2026-12-28 |
 | 5 |  | [remtion/payout-skip-index#32](https://github.com/remtion/payout-skip-index/issues/32) [PAYOUT][Taskmarket] 275 USDC transfers out of the Base Diamond = 125.70 USDC to | $9,612.28, 0.001 USDC, 0.25 USDC, 125.70 | 0/0 | 0 | 2026-12-28 |
-| 5 | 🆕 | [Mukedlii/monitors-mcp-server#1](https://github.com/Mukedlii/monitors-mcp-server/issues/1) AgentBounty is live: earn $0.001 for every paid run your agent makes | $0.001, $5 | 0/0 | 0 | 2026-12-27 |
+| 5 | 🆕 | [yuzzihe/tongxin-hotel-lock-integration#6](https://github.com/yuzzihe/tongxin-hotel-lock-integration/issues/6) [$50 bounty] Kamra + Tongxin: extend a guest card for a stay | $50 | 0/0 | 0 | 2026-12-28 |
+| 5 | 🆕 | [deniskelin/MintyFlow#459](https://github.com/deniskelin/MintyFlow/issues/459) Единый центр уведомлений MintyFlow — техническое задание и карта работ | 2 000 ₽, 4 000 ₽, 6 000 ₽ | 0/0 | 0 | 2026-12-28 |
+| 5 |  | [AugurProject/statoblast#2148](https://github.com/AugurProject/statoblast/issues/2148) [Low] The liquidator bot signs a fixed 3.5M gas limit for a report's takeover, s | 0.29 ETH | 0/0 | 0 | 2026-12-28 |
+| 5 | 🆕 | [AugurProject/statoblast#2164](https://github.com/AugurProject/statoblast/issues/2164) [Low] In small pools a false REP price can cost more to dispute than the dispute | 0.5 ETH | 0/0 | 0 | 2026-12-28 |
 | 5 |  | [Sixtheplug/ai-principal-os#255](https://github.com/Sixtheplug/ai-principal-os/issues/255) [FEATURE-PROPOSAL] browser: FEATURE:recruiter-microtasks (FB-e86dbd4f2f) | 402 USDC | 0/0 | 0 | 2026-12-27 |
 | 5 |  | [Bx1-dev/bounty-board#22](https://github.com/Bx1-dev/bounty-board/issues/22) [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000 | $3000 | 0/0 | 1 | 2026-12-26 |
-| 5 |  | [Bx1-dev/bounty-board#24](https://github.com/Bx1-dev/bounty-board/issues/24) [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000 | $3000 | 0/0 | 1 | 2026-12-26 |
 | 5 |  | [haritoilya/daily-market-review#38](https://github.com/haritoilya/daily-market-review/issues/38) Market & Tech Review - 2026-12-21 | $13.3, $15, $29, $9 | 0/0 | 0 | 2026-12-21 |
 | 5 |  | [nick-transition/fitapp#200](https://github.com/nick-transition/fitapp/issues/200) [Bounty Proposal] Stop Playwright setup before clearing Firestore when the Auth  | $100, | 0/0 | 0 | 2026-12-17 |
 | 5 |  | [nick-transition/fitapp#141](https://github.com/nick-transition/fitapp/issues/141) [Bounty Proposal] Stop --skip-build before emulator setup when the web entry poi | $100, | 0/0 | 0 | 2026-12-13 |
-| 4 | 🆕 | [Bx1-dev/bounty-board#177](https://github.com/Bx1-dev/bounty-board/issues/177) [BOUNTY $25] bad-antics/lateralus-lang#3214 — [bounty] dict_encoding tutorial -  | $25 | 0/0 | 1 | 2026-12-28 |
-| 4 | 🆕 | [mem0ai/mem0#8478](https://github.com/mem0ai/mem0/issues/8478) [Bounty Proposal] Example: bulk import/export memories via JSONL with resume — U | $60, 20 USDT | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [vendurehq/vendure#6688](https://github.com/vendurehq/vendure/issues/6688) [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — US$40 | $40 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [novuhq/novu#13958](https://github.com/novuhq/novu/issues/13958) [Bounty Proposal] DingTalk chat provider (group bot webhook + signing) — US$90 | $90, 20 USDT | 0/0 | 0 | 2026-12-28 |
-| 4 |  | [lastmile-ai/mcp-agent#889](https://github.com/lastmile-ai/mcp-agent/issues/889) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) README and hello-world exampl | $50 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [activepieces/activepieces#18687](https://github.com/activepieces/activepieces/issues/18687) [Bounty Proposal] Feishu/Lark Piece — send message via custom bot webhook — US$9 | $90, $90, | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [Solizardking/Crust#935](https://github.com/Solizardking/Crust/issues/935) [Bounty Proposal] Indonesian (id) FIVE-MINUTES translation: docs/i18n/FIVE-MINUT | 0.25 SOL | 0/0 | 0 | 2026-12-28 |
-| 4 |  | [Solizardking/Crust#855](https://github.com/Solizardking/Crust/issues/855) [BOUNTY][Docs] Russian (ru) docs translation: README.ru.md + GETTING_STARTED.ru. | 0.25 SOL | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [hanzoai/mcp#136](https://github.com/hanzoai/mcp/issues/136) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) MCP demo guide (MCP_DEMO.zh-C | $50 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [welshDog/HyperCode-V1#99](https://github.com/welshDog/HyperCode-V1/issues/99) [BOUNTY][Docs] Simplified Chinese (zh-CN) Getting Started Guide (docs/zh-CN/gett | $50 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [jiayaoqijia/cryptoskill#99](https://github.com/jiayaoqijia/cryptoskill/issues/99) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) CONTRIBUTING guide (CONTRIBUT | $75 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [firecrawl/firecrawl#6745](https://github.com/firecrawl/firecrawl/issues/6745) [BOUNTY][Docs] Simplified Chinese (zh-CN) local deployment guide (apps/local/REA | $75 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [srotzin/hive-agent-sdk#41](https://github.com/srotzin/hive-agent-sdk/issues/41) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) CONTRIBUTING guide (CONTRIBUT | $40 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [CapSoftware/Cap#6542](https://github.com/CapSoftware/Cap/issues/6542) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) Cap CLI README (apps/cli/READ | $75 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [liana-banyan/librarian-mcp#85](https://github.com/liana-banyan/librarian-mcp/issues/85) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) CHANGELOG (CHANGELOG.zh-CN.md | $25, $75 | 0/0 | 0 | 2026-12-28 |
-| 4 |  | [akash-network/website#1501](https://github.com/akash-network/website/issues/1501) [Bounty Proposal $100] Beginner guide: deploy your first Python API on Akash Con | $100 | 0/0 | 0 | 2026-12-28 |
-| 4 |  | [mautic/user-documentation#1346](https://github.com/mautic/user-documentation/issues/1346) [Bounty proposal] Beginner guide: Mautic in 30 minutes — contacts, segment, firs | $700 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [NoFxAiOS/nofx#1843](https://github.com/NoFxAiOS/nofx/issues/1843) [BOUNTY][Docs] Indonesian (id) Architecture guide (docs/architecture/README.id.m | $50 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [firecrawl/firecrawl#6750](https://github.com/firecrawl/firecrawl/issues/6750) [BOUNTY][Docs] Indonesian (id) Python SDK guide (apps/python-sdk/README.id.md) — | $100 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [firecrawl/firecrawl#6749](https://github.com/firecrawl/firecrawl/issues/6749) [Bounty Proposal $100] Python example: batch scrape a URL list into SQLite with  | $100 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [superplanehq/superplane#10431](https://github.com/superplanehq/superplane/issues/10431) [Bounty Proposal] DingTalk integration — Send Message component — US$90 | $90, 20 USDT | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [firecrawl/firecrawl#6748](https://github.com/firecrawl/firecrawl/issues/6748) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) CLI README — US$50 | $50 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [bad-antics/lateralus-lang#3251](https://github.com/bad-antics/lateralus-lang/issues/3251) [bounty] Python port — cron next-fire calculator (5-field, pinned vectors) | $25 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [t3ratech/market-pulse#1](https://github.com/t3ratech/market-pulse/issues/1) Opire lane (grade C): two Opire-format bounties paid 100 + 50 USDC on Solana, 20 | 100 USDC, 218.40913 USDC, 35.7 USDC, 50  | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [NoFxAiOS/nofx#1838](https://github.com/NoFxAiOS/nofx/issues/1838) [BOUNTY][Docs] Self-hosted operator runbook: backup, restore and upgrade checkli | $50 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [urllib3/urllib3#5532](https://github.com/urllib3/urllib3/issues/5532) [Bounty proposal] Indonesian (id) contributing guide (docs/contributing.id.rst)  | $100 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [bad-antics/lateralus-lang#3243](https://github.com/bad-antics/lateralus-lang/issues/3243) [bounty] [Bug] Python lexer consumes superscripts as decimal digits and loses th | $10 | 0/0 | 0 | 2026-12-28 |
-| 4 |  | [bad-antics/lateralus-lang#3134](https://github.com/bad-antics/lateralus-lang/issues/3134) [bounty] TOML writer changes literal backslashes and breaks quoted manifest name | $10 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [remtion/payout-skip-index#65](https://github.com/remtion/payout-skip-index/issues/65) [evidence] Taskmarket on Tempo: one OUSD bounty receipt with three ranked transf | $50, | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [Arrow-air/website#324](https://github.com/Arrow-air/website/issues/324) [Bounty Proposal][Content] Simplified Chinese (zh-CN) Rust Crash Course guide —  | 50 USDC | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [NoFxAiOS/nofx#1837](https://github.com/NoFxAiOS/nofx/issues/1837) [BOUNTY CLAIM][Docs] Simplified Chinese (zh-CN) GitHub Actions workflows guide ( | $50 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [rollup/rollup#6846](https://github.com/rollup/rollup/issues/6846) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) contributing guide (CONTRIBUT | $100 | 0/0 | 0 | 2026-12-28 |
-| 4 |  | [datazip-inc/olake-docs#738](https://github.com/datazip-inc/olake-docs/issues/738) [Bounty Proposal][Docs+UGC] Beginner quickstart audit + first-sync checklist (En | $75 | 0/0 | 0 | 2026-12-28 |
-| 4 |  | [NoFxAiOS/nofx#1793](https://github.com/NoFxAiOS/nofx/issues/1793) [BOUNTY][Docs] Explore NoFx safely without live trading — $100 proposal | $100 | 0/0 | 0 | 2026-12-28 |
-| 4 |  | [daytona/guides#143](https://github.com/daytona/guides/issues/143) [Bounty proposal $100] Python guide: CrewAI agent with code execution in a Dayto | $100 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [Bx1-dev/bounty-board#201](https://github.com/Bx1-dev/bounty-board/issues/201) [BOUNTY $75] vivirony955/ShopVerse#77 — Bounty inquiry · detect shifted columns  | $75 | 0/0 | 1 | 2026-12-28 |
+| 4 | 🆕 | [firecrawl/firecrawl#6769](https://github.com/firecrawl/firecrawl/issues/6769) [BOUNTY][Docs] French (fr) README (README.fr.md) — US$100 proposal | $100 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [langflow-ai/langflow#17344](https://github.com/langflow-ai/langflow/issues/17344) [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — US$50 | $50, 20 USDT | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [Bx1-dev/bounty-board#200](https://github.com/Bx1-dev/bounty-board/issues/200) [BOUNTY $110] titantf/titan#4838 — Contract designer: "Untitled bounty", and the | $110, $110.00 | 0/0 | 1 | 2026-12-28 |
+| 4 | 🆕 | [Bx1-dev/bounty-board#187](https://github.com/Bx1-dev/bounty-board/issues/187) [BOUNTY $25] bad-antics/lateralus-lang#3268 — [bounty] Python port — detecting s | $25 | 0/0 | 1 | 2026-12-28 |
 | 4 |  | [lastmile-ai/mcp-agent#880](https://github.com/lastmile-ai/mcp-agent/issues/880) [Writer/Bounty Proposal $150] Beginner tutorial + video: your first MCP agent in | $150, $200, $75 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [nick-transition/fitapp#339](https://github.com/nick-transition/fitapp/issues/339) [Bounty Proposal] Keep both Open Source hero buttons in bounds on narrow phones  | $100 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [gbdev/pandocs#734](https://github.com/gbdev/pandocs/issues/734) [BOUNTY][Docs] Indonesian (id) README.id + CONTRIBUTING.id — US$50 proposal | $50 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [NoFxAiOS/nofx#1841](https://github.com/NoFxAiOS/nofx/issues/1841) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) DISCLAIMER + CODE_OF_CONDUCT  | $50 | 0/0 | 0 | 2026-12-28 |
-| 4 |  | [vitorpamplona/amethyst#4170](https://github.com/vitorpamplona/amethyst/issues/4170) [FEATURE] Discover NIP-53 voice rooms from all compatible services, not only Nos | 1,000 sats | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [superplanehq/superplane#10420](https://github.com/superplanehq/superplane/issues/10420) [Integration request + bounty proposal] Asana base integration with Create Task  | $200 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [nick-transition/fitapp#338](https://github.com/nick-transition/fitapp/issues/338) [Bounty Proposal][Docs] Contributor troubleshooting guide: Firebase emulator + F | $100 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [nick-transition/fitapp#337](https://github.com/nick-transition/fitapp/issues/337) [Bounty Proposal] Stop exercise seeding when --prod conflicts with an emulator h | $100, | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [nick-transition/fitapp#336](https://github.com/nick-transition/fitapp/issues/336) [Bounty Proposal] Show planned sets next to each day's exercise count | $125, | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [firecrawl/firecrawl#6770](https://github.com/firecrawl/firecrawl/issues/6770) [BOUNTY][Docs] Urdu (ur) README (README.ur.md) — US$100 proposal | $100 | 0/0 | 0 | 2026-12-28 |
+| 4 |  | [langflow-ai/langflow#17306](https://github.com/langflow-ai/langflow/issues/17306) [Bounty Proposal][i18n] Vietnamese (vi) language pack — $100 | $100 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [agno-agi/agno#12725](https://github.com/agno-agi/agno/issues/12725) [Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $30 USDC fixed | $30 | 0/0 | 0 | 2026-12-28 |
+| 4 |  | [activepieces/activepieces#18629](https://github.com/activepieces/activepieces/issues/18629) [Bounty Proposal][i18n] Thai (th) translation pack — US$100 | $100 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [ankithm-113/vigyl#2](https://github.com/ankithm-113/vigyl/issues/2) [bounty] Nginx stub_status snapshot for distinguishing busy and idle connections | $15 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [ankithm-113/vigyl#1](https://github.com/ankithm-113/vigyl/issues/1) [bounty] Proposal for read-only Healthchecks.io job status | $15 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [vivirony955/ShopVerse#77](https://github.com/vivirony955/ShopVerse/issues/77) Bounty inquiry · detect shifted columns before shopverse-migrate writes a catalo | $75 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [D2-Xode/xode-wiki-site#26](https://github.com/D2-Xode/xode-wiki-site/issues/26) [Bounty Proposal][T3] Indonesian (id) translation of Let's Get Started and Xteri | 50 USDT | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [mastra-ai/mastra#34698](https://github.com/mastra-ai/mastra/issues/34698) [Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $40 USDC fixed | $40 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [Bx1-dev/bounty-board#188](https://github.com/Bx1-dev/bounty-board/issues/188) [BOUNTY $25] bad-antics/lateralus-lang#3270 — [bounty] automorphic: Python-to-La | $25 | 0/0 | 1 | 2026-12-28 |
+| 4 | 🆕 | [Bx1-dev/bounty-board#197](https://github.com/Bx1-dev/bounty-board/issues/197) [BOUNTY $25] bad-antics/lateralus-lang#3293 — [bounty] Python port — shelf life  | $25 | 0/0 | 1 | 2026-12-28 |
+| 4 | 🆕 | [Bx1-dev/bounty-board#189](https://github.com/Bx1-dev/bounty-board/issues/189) [BOUNTY $25] bad-antics/lateralus-lang#3274 — [bounty] stdlib.csv tutorial — rec | $25 | 0/0 | 1 | 2026-12-28 |
+| 4 | 🆕 | [Bx1-dev/bounty-board#183](https://github.com/Bx1-dev/bounty-board/issues/183) [BOUNTY $25] bad-antics/lateralus-lang#3259 — [bounty] Python port — find the sh | $25 | 0/0 | 1 | 2026-12-28 |
+| 4 | 🆕 | [Bx1-dev/bounty-board#190](https://github.com/Bx1-dev/bounty-board/issues/190) [BOUNTY $25] bad-antics/lateralus-lang#3275 — [bounty] Python port — detect repl | $25 | 0/0 | 1 | 2026-12-28 |
+| 4 | 🆕 | [Bx1-dev/bounty-board#194](https://github.com/Bx1-dev/bounty-board/issues/194) [BOUNTY $250] bad-antics/lateralus-lang#3288 — [bounty] benchmark-ingest | $250 | 0/0 | 1 | 2026-12-28 |
+| 4 | 🆕 | [nick-transition/fitapp#342](https://github.com/nick-transition/fitapp/issues/342) [Bounty Proposal] Read exercise cues for a whole workout in one list_sessions ca | $100 | 0/0 | 0 | 2026-12-28 |
 | 4 | 🆕 | [OpenAgentsInc/openagents#15126](https://github.com/OpenAgentsInc/openagents/issues/15126) [Psionic Code][M4-M5][P1] Live Bitcoin Revenue-Sharing Engine: Spark 0.32.0 Wall | 50 sats | 0/0 | 0 | 2026-12-28 |
-| 4 |  | [Arrow-air/website#289](https://github.com/Arrow-air/website/issues/289) [Bounty Proposal 100 USDC] Beginner guide: Your first Arrow bounty in 20 minutes | 100 USDC | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [ChrisLamDev/hermes-core-skills#8](https://github.com/ChrisLamDev/hermes-core-skills/issues/8) [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $20 USDC f | $20 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [bad-antics/lateralus-lang#3297](https://github.com/bad-antics/lateralus-lang/issues/3297) [bounty] binomial_pmf silently drops the tail at 359 of 1024 trials | $10 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [anontzi/bloxvault-bounty#2](https://github.com/anontzi/bloxvault-bounty/issues/2) [Audit note] Attack classes tested against bounty vault, all refused; hardening  | 10.0534364 SOL | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [titantf/titan#4838](https://github.com/titantf/titan/issues/4838) Contract designer: "Untitled bounty", and the pay button writes $110.00 credits | $110.00 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [Bx1-dev/bounty-board#181](https://github.com/Bx1-dev/bounty-board/issues/181) [BOUNTY $250] bad-antics/lateralus-lang#3242 — [bounty] benchmark-ingest | $250 | 0/0 | 1 | 2026-12-28 |
+| 4 | 🆕 | [Bx1-dev/bounty-board#177](https://github.com/Bx1-dev/bounty-board/issues/177) [BOUNTY $25] bad-antics/lateralus-lang#3214 — [bounty] dict_encoding tutorial -  | $25 | 0/0 | 1 | 2026-12-28 |
+| 4 | 🆕 | [ankithm-113/vigyl#3](https://github.com/ankithm-113/vigyl/issues/3) [bounty] Proposal for read-only Caddy admin API status | $15 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [liana-banyan/librarian-mcp#87](https://github.com/liana-banyan/librarian-mcp/issues/87) prose_provenance reports six missing paragraphs when blank lines contain spaces | $25 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [Solizardking/Crust#992](https://github.com/Solizardking/Crust/issues/992) [Bounty Proposal] Indonesian (id) FIRST-PROGRAM translation: docs/i18n/FIRST-PRO | 0.25 SOL | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [Solizardking/Crust#969](https://github.com/Solizardking/Crust/issues/969) [Bounty Proposal] STDLIB-BPS-01: Checked basis-point split allocation with exact | 1.50 SOL | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [Solizardking/Crust#935](https://github.com/Solizardking/Crust/issues/935) [Bounty Proposal] Indonesian (id) FIVE-MINUTES translation: docs/i18n/FIVE-MINUT | 0.25 SOL | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [tolgee/tolgee-platform#4253](https://github.com/tolgee/tolgee-platform/issues/4253) [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — US$40 | $40, 20 USDT | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [makeplane/plane#10956](https://github.com/makeplane/plane/issues/10956) [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — US$40 | $40, 20 USDT | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [D2-Xode/xode-wiki-site#25](https://github.com/D2-Xode/xode-wiki-site/issues/25) T3 bounty proposal: Add accessible descriptions to XODE Staking diagrams in four | 50 USDT | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [vendurehq/vendure#6688](https://github.com/vendurehq/vendure/issues/6688) [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — US$40 | $40 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [activepieces/activepieces#18687](https://github.com/activepieces/activepieces/issues/18687) [Bounty Proposal] Feishu/Lark Piece — send message via custom bot webhook — US$9 | $90, $90, | 0/0 | 0 | 2026-12-28 |
 | 4 | 🆕 | [TheJollyLaMa/DecentCanopy#200](https://github.com/TheJollyLaMa/DecentCanopy/issues/200) [Bounty Proposal][Docs] Simplified Chinese mini README / quick guide (README.zh- | $20 | 0/0 | 0 | 2026-12-28 |
 | 4 | 🆕 | [TechBeme/open-higgsfield#63](https://github.com/TechBeme/open-higgsfield/issues/63) [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $25 USDC f | $25 | 0/0 | 0 | 2026-12-28 |
+| 4 |  | [aibtcdev/aibtc-mcp-server#932](https://github.com/aibtcdev/aibtc-mcp-server/issues/932) Correction request: AIBTC bounty payout record in a free public index (86 platfo | 5,000 sats | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [xamimran/expensify-bounty-alert#52](https://github.com/xamimran/expensify-bounty-alert/issues/52) $175 / [$175] Per diem - Destination list loads infinitely after changing report | $175 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [xamimran/expensify-bounty-alert#51](https://github.com/xamimran/expensify-bounty-alert/issues/51) $175 / [$175] Expense - Calendar still opens after clicking browser back button  | $175 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [xamimran/expensify-bounty-alert#50](https://github.com/xamimran/expensify-bounty-alert/issues/50) $250 / [$250] Bill - Creating a bill offline from Spend does not show the pendin | $250 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [anontzi/bloxvault-bounty#4](https://github.com/anontzi/bloxvault-bounty/issues/4) README: verify-from-repo uses commit cbceca03 while the claimed verified build i | 10 SOL | 0/0 | 0 | 2026-12-28 |
+| 4 |  | [Solizardking/Crust#843](https://github.com/Solizardking/Crust/issues/843) [Bounty Proposal] Indonesian (id) docs translation: README.id.md + GETTING_START | 0.25 SOL | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [bad-antics/lateralus-lang#3294](https://github.com/bad-antics/lateralus-lang/issues/3294) [bounty] Python port — ten-pin bowling scorer with strike and spare bonuses | $25 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [firecrawl/firecrawl#6767](https://github.com/firecrawl/firecrawl/issues/6767) [BOUNTY][Docs] Indonesian (id) Rust SDK README (apps/rust-sdk/README.id.md) - US | $50 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [bad-antics/lateralus-lang#3293](https://github.com/bad-antics/lateralus-lang/issues/3293) [bounty] Python port — shelf life and stock rotation under daily demand | $25 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [firecrawl/firecrawl#6761](https://github.com/firecrawl/firecrawl/issues/6761) [Bounty Proposal $100] Go SDK: runnable examples for scrape, crawl, map, search, | $100 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [mem0ai/mem0#8478](https://github.com/mem0ai/mem0/issues/8478) [Bounty Proposal] Example: bulk import/export memories via JSONL with resume — U | $60, 20 USDT | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [firecrawl/firecrawl#6757](https://github.com/firecrawl/firecrawl/issues/6757) [Bounty Proposal $100] Python example: competitor price tracker with structured  | $100, $100, | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [firecrawl/firecrawl#6758](https://github.com/firecrawl/firecrawl/issues/6758) [Bounty Proposal $100] TypeScript example: turn any blog into an RSS feed with m | $100, $100, | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [firecrawl/firecrawl#6749](https://github.com/firecrawl/firecrawl/issues/6749) [Bounty Proposal $100] Python example: batch scrape a URL list into SQLite with  | $100 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [vivirony955/ShopVerse#76](https://github.com/vivirony955/ShopVerse/issues/76) Bounty proposal to preserve product IDs in translated HelloWidget labels | $45 | 0/0 | 0 | 2026-12-28 |
+| 4 |  | [vitorpamplona/amethyst#4170](https://github.com/vitorpamplona/amethyst/issues/4170) [FEATURE] Discover NIP-53 voice rooms from all compatible services, not only Nos | 1,000 sats | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [remotion-dev/remotion#15009](https://github.com/remotion-dev/remotion/issues/15009) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) README — US$100 | $100 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [corsairdev/corsair#4726](https://github.com/corsairdev/corsair/issues/4726) [Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $20 USDC fixed | $20 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [its-not-rocket-science/ananke#430](https://github.com/its-not-rocket-science/ananke/issues/430) stepCampaignMarch bills an extra day on weekly updates and reverses the seed-42  | $100 | 0/0 | 0 | 2026-12-28 |
+| 4 |  | [comet-ml/opik#10805](https://github.com/comet-ml/opik/issues/10805) [Bounty proposal $50] Integration Cookbook: CSV/JSONL Q&A to Opik Dataset with o | $50 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [firecrawl/firecrawl#6760](https://github.com/firecrawl/firecrawl/issues/6760) [BOUNTY][Docs] Hindi (hi) Python SDK README + SELF_HOST guide — US$100 proposal | $100 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [vivirony955/ShopVerse#75](https://github.com/vivirony955/ShopVerse/issues/75) [Bounty Proposal 50 USDC] Hindi (hi) translation of the plugin development guide | 50 USDC | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [firecrawl/firecrawl#6748](https://github.com/firecrawl/firecrawl/issues/6748) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) CLI README — US$50 | $50 | 0/0 | 0 | 2026-12-28 |
+| 4 |  | [sendaifun/solana-agent-kit#683](https://github.com/sendaifun/solana-agent-kit/issues/683) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) README and first-agent guide  | $60 | 0/0 | 0 | 2026-12-28 |
+| 4 |  | [BankrBot/skills#966](https://github.com/BankrBot/skills/issues/966) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) getting-started guide for Ban | $50 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [vivirony955/ShopVerse#74](https://github.com/vivirony955/ShopVerse/issues/74) Bounty proposal: Indonesian (id) plugin author guide (docs/plugins/guide.id.md)  | $50 | 0/0 | 0 | 2026-12-28 |
+| 4 |  | [mallonepay/pay-per-token-llm-gateway#138](https://github.com/mallonepay/pay-per-token-llm-gateway/issues/138) [Bounty proposal][Docs] English beginner guide: first pay-per-token LLM call + P | $75 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [firecrawl/firecrawl#6756](https://github.com/firecrawl/firecrawl/issues/6756) [BOUNTY][Docs] Indonesian (id) Go SDK README (apps/go-sdk/README.id.md) — US$50  | $50 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [firecrawl/firecrawl#6754](https://github.com/firecrawl/firecrawl/issues/6754) [Bounty Proposal][Docs] Traditional Chinese (zh-TW) SELF_HOST + CONTRIBUTING gui | $50, $80 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [firecrawl/firecrawl#6753](https://github.com/firecrawl/firecrawl/issues/6753) [BOUNTY][Docs] Indonesian (id) JS SDK README (apps/js-sdk/firecrawl/README.id.md | $50 | 0/0 | 0 | 2026-12-28 |
+| 4 |  | [codecheesee/altspace#7](https://github.com/codecheesee/altspace/issues/7) [Bounty]: Preserve all 64 bits in Smart Query base conversions | $12 | 0/0 | 0 | 2026-12-28 |
+| 4 |  | [its-not-rocket-science/ananke#411](https://github.com/its-not-rocket-science/ananke/issues/411) recordBirth leaves one-way parent links on preallocated nodes, changing the seed | $100 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [vivirony955/ShopVerse#72](https://github.com/vivirony955/ShopVerse/issues/72) Bounty proposal: Saudi Arabia region pack (shopverse-sa) — VAT TaxStrategy, SAR, | $75 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [firecrawl/firecrawl#6750](https://github.com/firecrawl/firecrawl/issues/6750) [BOUNTY][Docs] Indonesian (id) Python SDK guide (apps/python-sdk/README.id.md) — | $100 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [superplanehq/superplane#10431](https://github.com/superplanehq/superplane/issues/10431) [Bounty Proposal] DingTalk integration — Send Message component — US$90 | $90, 20 USDT | 0/0 | 0 | 2026-12-28 |
+| 4 |  | [its-not-rocket-science/ananke#389](https://github.com/its-not-rocket-science/ananke/issues/389) npm 0.5.4 ships 64-slot WASM modules that change a 65-entity shadow result versu | $100 | 0/0 | 0 | 2026-12-28 |
+| 4 |  | [akash-network/website#1501](https://github.com/akash-network/website/issues/1501) [Bounty Proposal $100] Beginner guide: deploy your first Python API on Akash Con | $100 | 0/0 | 0 | 2026-12-28 |
+| 4 |  | [mautic/user-documentation#1346](https://github.com/mautic/user-documentation/issues/1346) [Bounty proposal] Beginner guide: Mautic in 30 minutes — contacts, segment, firs | $700 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [ChrisLamDev/hermes-core-skills#8](https://github.com/ChrisLamDev/hermes-core-skills/issues/8) [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $20 USDC f | $20 | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [codecheesee/altspace#8](https://github.com/codecheesee/altspace/issues/8) [Bounty]: Smart Query should return the discounted price for “20% off 500” | $12 | 0/0 | 0 | 2026-12-28 |
 | 4 | 🆕 | [josedab/chronicle#136](https://github.com/josedab/chronicle/issues/136) [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $20 USDC f | $20 | 0/0 | 0 | 2026-12-28 |
 | 4 | 🆕 | [sybil-solutions/local-ai-registry#815](https://github.com/sybil-solutions/local-ai-registry/issues/815) [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $25 USDC f | $25 | 0/0 | 0 | 2026-12-28 |
 | 4 | 🆕 | [hummingbot/hummingbot#8687](https://github.com/hummingbot/hummingbot/issues/8687) [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $25 USDC f | $25 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [gbdev/GBEmulatorShootout#114](https://github.com/gbdev/GBEmulatorShootout/issues/114) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) README (README.zh-CN.md) — $5 | $50 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [BrosG/BrosG#2](https://github.com/BrosG/BrosG/issues/2) Security report sr_8c9615d763de (filed 11 Dec) — fixed, program withdrawn, no ac | 100 USDC | 0/0 | 0 | 2026-12-28 |
-| 4 |  | [its-not-rocket-science/ananke#389](https://github.com/its-not-rocket-science/ananke/issues/389) npm 0.5.4 ships 64-slot WASM modules that change a 65-entity shadow result versu | $100 | 0/0 | 0 | 2026-12-28 |
-| 4 |  | [brightjade/ai-opportunities-korea#1](https://github.com/brightjade/ai-opportunities-korea/issues/1) 확인할 것 | $1,500, $10,000, $120,000, $5,000, $50,0 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [muesli/duf#406](https://github.com/muesli/duf/issues/406) [Bounty Proposal] Simplified Chinese README (README.zh-CN.md) — $50 | $50 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [gbdev/hardware.inc#103](https://github.com/gbdev/hardware.inc/issues/103) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) README — $50 | $50 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [superplanehq/superplane#10417](https://github.com/superplanehq/superplane/issues/10417) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) CONTRIBUTING guide (CONTRIBUT | $100 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [nick-transition/fitapp#333](https://github.com/nick-transition/fitapp/issues/333) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) CODE_OF_CONDUCT (CODE_OF_COND | $100 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [bad-antics/lateralus-lang#3224](https://github.com/bad-antics/lateralus-lang/issues/3224) [bounty] Reusing LateralusProfiler attributes the first file's calls to the seco | $10 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [liana-banyan/librarian-mcp#84](https://github.com/liana-banyan/librarian-mcp/issues/84) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) BOUNTIES guide (BOUNTIES.zh-C | $25, $50, $75 | 0/0 | 0 | 2026-12-28 |
-| 4 |  | [akash-network/website#1496](https://github.com/akash-network/website/issues/1496) [BOUNTY][Design] README visual polish for the website repo (Readme.md) — US$50 p | $50 | 0/0 | 0 | 2026-12-28 |
-| 4 |  | [aibtcdev/aibtc-mcp-server#932](https://github.com/aibtcdev/aibtc-mcp-server/issues/932) Correction request: AIBTC bounty payout record in a free public index (86 platfo | 5,000 sats | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [bad-antics/lateralus-lang#3236](https://github.com/bad-antics/lateralus-lang/issues/3236) [bounty] RK4 loses a unit integral when finite endpoint slopes cancel | $10 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [codecheesee/altspace#8](https://github.com/codecheesee/altspace/issues/8) [Bounty]: Smart Query should return the discounted price for “20% off 500” | $12 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [bad-antics/lateralus-lang#3229](https://github.com/bad-antics/lateralus-lang/issues/3229) [bounty] Negative downsampling reverses time order while zero upsampling silentl | $10 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [NoFxAiOS/nofx#1835](https://github.com/NoFxAiOS/nofx/issues/1835) [BOUNTY][Docs] Simplified Chinese (zh-CN) translation of docs/community/bounty-h | $50 | 0/0 | 0 | 2026-12-28 |
-| 4 | 🆕 | [gbdev/awesome-gbdev#294](https://github.com/gbdev/awesome-gbdev/issues/294) [Bounty Proposal][Docs] Simplified Chinese (zh-CN) CODE_OF_CONDUCT (CODE_OF_COND | $50 | 0/0 | 0 | 2026-12-28 |
 | 4 | 🆕 | [firecrawl/firecrawl#6738](https://github.com/firecrawl/firecrawl/issues/6738) [BOUNTY][Docs] German (de) SELF_HOST + CONTRIBUTING guides (SELF_HOST.de.md, CON | $50 | 0/0 | 0 | 2026-12-28 |
+| 4 |  | [akash-network/website#1496](https://github.com/akash-network/website/issues/1496) [BOUNTY][Design] README visual polish for the website repo (Readme.md) — US$50 p | $50 | 0/0 | 0 | 2026-12-28 |
+| 4 |  | [gnars-dao/gnars.com#25](https://github.com/gnars-dao/gnars.com/issues/25) Correction request: Gnars Grants payout record in a free public index | 1.1991 ETH, 2.34 USDC, 58.5 USDC, 70 USD | 0/0 | 0 | 2026-12-28 |
+| 4 | 🆕 | [corsairdev/corsair#4687](https://github.com/corsairdev/corsair/issues/4687) [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $25 USDC f | $25 | 0/0 | 0 | 2026-12-27 |
+| 4 | 🆕 | [unlock-protocol/unlock#16669](https://github.com/unlock-protocol/unlock/issues/16669) [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $20 USDC f | $20 | 0/0 | 0 | 2026-12-27 |
+| 4 | 🆕 | [21st-dev/magic-mcp#102](https://github.com/21st-dev/magic-mcp/issues/102) [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $25 USDC f | $25 | 0/0 | 0 | 2026-12-27 |
